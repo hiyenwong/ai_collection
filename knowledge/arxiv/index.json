@@ -14661,5 +14661,825 @@
     "published": "2026-10-30",
     "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-is-a-game-a-markov",
     "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37669v1",
+    "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
+    "authors": "Zihe Wei, Zilong Yang, Sheng Xiang",
+    "url": "https://arxiv.org/abs/2611.37669v1",
+    "utility": 1.0,
+    "categories": [
+      "cs.LG",
+      "cs.SI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/brace-calibrated-multi-view-tabular-ensembles-for",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37223v1",
+    "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+    "authors": "Binjie Zhang, Jiahao Tang, Alex Jinpeng Wang, Mike Zheng",
+    "url": "https://arxiv.org/abs/2611.37223v1",
+    "utility": 1.0,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/prft-prefix-rejection-fine-tuning-for-multimodal",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36759v1",
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "authors": "Konstantinos Barmpas, Na Lee, Yannis Panagakis, Nikolaos Laskaris, Shibeshih Mitiku Belachew...",
+    "url": "https://arxiv.org/abs/2611.36759v1",
+    "utility": 1.0,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/benchmarking-eeg-foundation-models-for-decoding",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.36706v1",
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "authors": "Litong Liu, Tianxin Wei, Yuanchen Bei, Sikai Cheng, Xuying Ning...",
+    "url": "https://arxiv.org/abs/2611.36706v1",
+    "utility": 1.0,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/memrsi-learning-self-improving-memory-agents-via",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36629v1",
+    "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking",
+    "authors": "Aviram Zilberman, Rubin Krief, Abed Showgan, Andres Murillo, Ortal Lavi...",
+    "url": "https://arxiv.org/abs/2611.36629v1",
+    "utility": 1.0,
+    "categories": [
+      "cs.NI",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/config-but-verify-regenet-a-reflective",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37799v1",
+    "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+    "authors": "Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo, Chen Liang...",
+    "url": "https://arxiv.org/abs/2611.37799v1",
+    "utility": 0.99,
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/beyond-decoupled-control-rethinking-whole-body-navigation",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37368v1",
+    "title": "Not All Tokens Should Be Treated Equally: Context Credits Reassignment",
+    "authors": "Shujian Gao, Yuan Wang, Jiamei Yan, Penghao Zhou, Qinglei Wang...",
+    "url": "https://arxiv.org/abs/2611.37368v1",
+    "utility": 0.99,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/not-all-tokens-should-be-treated",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37317v1",
+    "title": "Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising",
+    "authors": "Jasmeet Singh Bindra, Siddharth Panwar",
+    "url": "https://arxiv.org/abs/2611.37317v1",
+    "utility": 0.99,
+    "categories": [
+      "eess.SP",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/model-capacity-and-the-limits-of",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37204v1",
+    "title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+    "authors": "Riccardo Terrenzi",
+    "url": "https://arxiv.org/abs/2611.37204v1",
+    "utility": 0.99,
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/delegate-or-pay-llm-agents-navigating",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37906v1",
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "authors": "Qian Yang, Pengcheng Qiu, Qiaoyu Zheng, Kai Wang, Shanhua Tang...",
+    "url": "https://arxiv.org/abs/2611.37906v1",
+    "utility": 0.97,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/a-proactive-longitudinal-clinical-agent-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37274v1",
+    "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+    "authors": "Shuyun Yang, Rongzhao Zhang, Tao Yang, Yiran Wang, Xiangyu Li...",
+    "url": "https://arxiv.org/abs/2611.37274v1",
+    "utility": 0.97,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/intern-med-step-level-credit-assignment-for-medical",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36849v1",
+    "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+    "authors": "Han Yin, Yining Hong, Jiageng Liu, Jieneng Chen, Ruohan Zhang...",
+    "url": "https://arxiv.org/abs/2611.36849v1",
+    "utility": 0.97,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/spatialtom-modeling-multi-agent-theory-of-mind",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37390v1",
+    "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+    "authors": "Kelvin J. L. Koa, Ziling Liu, Yuncong Liu, Zhengxi Qian, Shengqiong Wu...",
+    "url": "https://arxiv.org/abs/2611.37390v1",
+    "utility": 0.95,
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "q-fin.CP",
+      "q-fin.TR"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/dont-model-the-price-model-the",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37281v1",
+    "title": "TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition",
+    "authors": "Beomchan Park, Seongho Kim, Yong Man Ro",
+    "url": "https://arxiv.org/abs/2611.37281v1",
+    "utility": 0.94,
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/tars-extending-reinforcement-learning-gains-to",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37828v1",
+    "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+    "authors": "Pouya M. Ghari, Heinrich Peters, Jialu Wang, Navid Hashemi, Alireza Hashemi...",
+    "url": "https://arxiv.org/abs/2611.37828v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/explanation-guided-distillation-for-human-aligned-llm-judges",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37706v1",
+    "title": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+    "authors": "Shounak Paul, Seungeon Lee, Christoph Engel, Krishna P. Gummadi",
+    "url": "https://arxiv.org/abs/2611.37706v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/can-an-llm-reason-like-a",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37686v1",
+    "title": "PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos",
+    "authors": "Lorenzo Venturoli, Nikola Popovic, Alessio Tonioni, Yongqin Xian, Luc Van Gool...",
+    "url": "https://arxiv.org/abs/2611.37686v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/prep-predictive-polymorphic-memory-for-long-form",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37661v1",
+    "title": "Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles",
+    "authors": "Catherine Rodriquez, James Ghawaly",
+    "url": "https://arxiv.org/abs/2611.37661v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.NE"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/characterizing-behavioral-policy-differentiation-under-aggregation",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37031v1",
+    "title": "ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning",
+    "authors": "Shi Qiu, Ziwei Yan, Yunkai Dang, Hongguang Zhang, Wenbin Li",
+    "url": "https://arxiv.org/abs/2611.37031v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/icl-r-reconstructing-the-computational-effects-of",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.36784v1",
+    "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+    "authors": "Rui Li, Zixuan Hu, Fucheng Cai, Chenxi Li, Zhangrui Zhao...",
+    "url": "https://arxiv.org/abs/2611.36784v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/scigenesis-building-executable-scientific-worlds-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36664v1",
+    "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
+    "authors": "Yihan Wu, Shihao Xiang, Yinan Yu, Shuai Wang",
+    "url": "https://arxiv.org/abs/2611.36664v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.AI",
+      "cs.DB",
+      "cs.IR"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/tournament-on-path-global-relation-abstraction",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37632v1",
+    "title": "LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening",
+    "authors": "Halid A. Kadi, John Oyekan, Kasim Terzic",
+    "url": "https://arxiv.org/abs/2611.37632v1",
+    "utility": 0.91,
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/lagarnet-latent-world-models-for-quasi-static",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37357v1",
+    "title": "BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks",
+    "authors": "Koushik Layek, Yogender Kumar, Ramesh Naidu Laveti, Hari Babu Pasupuleti",
+    "url": "https://arxiv.org/abs/2611.37357v1",
+    "utility": 0.91,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/bhashaguard-robust-transformer-models-for-hindi",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37053v1",
+    "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+    "authors": "Xueyuan Yang, Yuxi Wang, Ruizhe Chen, Zhenliang Zhang, Yujia Peng",
+    "url": "https://arxiv.org/abs/2611.37053v1",
+    "utility": 0.91,
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/embodiedmonitor-can-embodied-agents-reliably-assess",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37955v1",
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "authors": "Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas",
+    "url": "https://arxiv.org/abs/2611.37955v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/grounded-in-imagination-belief-guided-embodied-task",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37624v1",
+    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+    "authors": "Weihong Zhong, Xuan Luo, Mao Zheng, Mingyang Song, Xiaocheng Feng...",
+    "url": "https://arxiv.org/abs/2611.37624v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/procap-decomposing-credit-assignment-for-long-horizon",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37600v1",
+    "title": "Policy Learning via Active Preference Collection with Applications to AI Prompt Routing",
+    "authors": "Subhrajyoty Roy, Zhimei Ren, Mengxin Yu",
+    "url": "https://arxiv.org/abs/2611.37600v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.LG",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/policy-learning-via-active-preference-collection",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37375v1",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "authors": "LightDecision-1 Team,  :, Junhao Shen, Mingqi Gao, Zishan Xu...",
+    "url": "https://arxiv.org/abs/2611.37375v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/lightdecision-1-an-open-vocabulary-probabilistic-multimodal-decision",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37191v1",
+    "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling",
+    "authors": "Yu Bao, Pak Lon Ip, Qiyu Ruan, Xitong Gao, Chengzhong Xu",
+    "url": "https://arxiv.org/abs/2611.37191v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/sprm-from-cooperative-games-to-marginal-contribution",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.36740v1",
+    "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+    "authors": "Abdulkadir Gokce, Yingtian Tang, Martin Schrimpf",
+    "url": "https://arxiv.org/abs/2611.36740v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.LG",
+      "q-bio.NC"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/multimodal-scaling-laws-for-task-data-optimized",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.36639v1",
+    "title": "What Survives Composition? A Survey of Hyperbolic Neural Networks, Dynamics, and Evidence",
+    "authors": "Nico Alvarado",
+    "url": "https://arxiv.org/abs/2611.36639v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/what-survives-composition-a-survey-of",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37941v1",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "authors": "Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai...",
+    "url": "https://arxiv.org/abs/2611.37941v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/compass-bridging-agentic-reasoning-and-dexterous",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37346v1",
+    "title": "Promises & Perils of EEG Foundation Models: On the Role of Pretraining",
+    "authors": "Tom Maye-Lasserre, Van-Tam Nguyen, Nikola Simidjievski",
+    "url": "https://arxiv.org/abs/2611.37346v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/promises-perils-of-eeg-foundation-models",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37262v1",
+    "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+    "authors": "Junchao Li, Jinghang Wang, Yuchen Zhang, Yun Wu, Wai Yuet Chiu...",
+    "url": "https://arxiv.org/abs/2611.37262v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.AI",
+      "cs.DB"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/cad-from-code-a-programmatic-data-engine-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37247v1",
+    "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+    "authors": "Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao...",
+    "url": "https://arxiv.org/abs/2611.37247v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/less-fusion-same-action-revisiting-redundant",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37051v1",
+    "title": "A Hybrid Deep Learning and Variational Quantum Circuit Approach for TREC Question Classification",
+    "authors": "SK Saif Ibna Ezhar Arko, Zijia Zhao, Maha A. Metawei",
+    "url": "https://arxiv.org/abs/2611.37051v1",
+    "utility": 0.89,
+    "categories": [
+      "quant-ph",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/a-hybrid-deep-learning-and-variational",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37049v1",
+    "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+    "authors": "Ziyuan Zhao, Yuxuan Wu, Gus Xia",
+    "url": "https://arxiv.org/abs/2611.37049v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/fane-function-aligned-neural-engine-for-rule-consistent",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.36676v1",
+    "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+    "authors": "Pedro Moreira, Leonida Lumburovska",
+    "url": "https://arxiv.org/abs/2611.36676v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/how-much-weight-can-your-llm",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.36650v1",
+    "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
+    "authors": "Victor Barres, Bharat Mekala, Aden Barton, Harin Lim, Leonardo Montes Quiliche...",
+    "url": "https://arxiv.org/abs/2611.36650v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-26",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/coworkerbench-evaluating-ai-agents-as-coworkers",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37241v1",
+    "title": "Scene-Graph Steering for Video Diffusion Models",
+    "authors": "Leonardo Stoppani, Donald Shenaj, Davide Bacciu",
+    "url": "https://arxiv.org/abs/2611.37241v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/scene-graph-steering-for-video-diffusion-models",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37216v1",
+    "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+    "authors": "Aya Fadel, Walid Fahs, Rodayna Hmede, Rida Khatoun, Omran Berjawi",
+    "url": "https://arxiv.org/abs/2611.37216v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/redundancy-is-not-independence-measuring-and",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37125v1",
+    "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+    "authors": "Abdurrahman Gumus",
+    "url": "https://arxiv.org/abs/2611.37125v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/evidenceagentbench-rubric-scored-evaluation-of-llm-agents",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37096v1",
+    "title": "Simple Flow Gradient: Fine-Tuning Flow Policies with the Direct Q-Gradient",
+    "authors": "Jiahong Tang, Jiaju He, Zhiyuan Yang, Ruyang Han, Jiahao Cui...",
+    "url": "https://arxiv.org/abs/2611.37096v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/simple-flow-gradient-fine-tuning-flow-policies",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37090v1",
+    "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+    "authors": "Mingju Gao, Zhaoxu Sun, Fan Jiang, Ziyu Zhu, Mengchao Wang...",
+    "url": "https://arxiv.org/abs/2611.37090v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/fantasyevo-self-evolving-harnesses-for-physically-faithful",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37057v1",
+    "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+    "authors": "Tianle Cao, Anran Li, Hua Xu, Qingyu Chen",
+    "url": "https://arxiv.org/abs/2611.37057v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/pub2fedie-public-biomedical-adapter-preparation-for",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.36986v1",
+    "title": "Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning",
+    "authors": "Chenyi Xiong, Yan Zhang, Yueluan Huang, Lu Wang, Kui Xiao...",
+    "url": "https://arxiv.org/abs/2611.36986v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/agree-to-disagree-multimodal-autonomous-negotiation",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36896v1",
+    "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents",
+    "authors": "Junhao Xing, Risa Shinoda, Yang Yang, Meng-Yu Jennifer Kuo, Hiroaki Santo...",
+    "url": "https://arxiv.org/abs/2611.36896v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/plantweaver-growing-simulation-ready-plant-populations-with",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36893v1",
+    "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+    "authors": "Zedong Liu, Xinyang Ma, Man Liu, Bing Lu, Chen Yuhan...",
+    "url": "https://arxiv.org/abs/2611.36893v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/weave-compressing-state-changes-along-native",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36854v1",
+    "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+    "authors": "Chiyue Wang, Dong She, Yang Gao, Zhanpeng Jin",
+    "url": "https://arxiv.org/abs/2611.36854v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/handcontextllm-task-aware-evidence-selection-for-continuous",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.36762v1",
+    "title": "LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis",
+    "authors": "Lokendra S. Thakur, James Dale Berry",
+    "url": "https://arxiv.org/abs/2611.36762v1",
+    "utility": 0.87,
+    "categories": [
+      "math.AT",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/levitas-an-operator-theoretic-variational-model-for",
+    "skill_category": "general-ml"
+  },
+  {
+    "id": "2611.37136v1",
+    "title": "Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments",
+    "authors": "Qiyi Wang, Weigao Sun, Junpeng Zhao, Keda Li, Junhan Shi...",
+    "url": "https://arxiv.org/abs/2611.37136v1",
+    "utility": 0.86,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/recall-or-recheck-evaluating-memory-augmented-agents",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37948v1",
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "authors": "Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen...",
+    "url": "https://arxiv.org/abs/2611.37948v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/cogact2-pretraining-simple-vision-language-action-models-for",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37854v1",
+    "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+    "authors": "Cao Zhuo, Zhang Yingsheng, Qi Zekun, Chen Xuchuan, Li Zekai...",
+    "url": "https://arxiv.org/abs/2611.37854v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/alv-advancing-whole-body-intelligence-in-reverse",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37679v1",
+    "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+    "authors": "Kaili Wang, Ben Stoffelen, Alejandra Lopez de Aberasturi Gomez, Diederik M. Roijers, Ludovic Denoyer...",
+    "url": "https://arxiv.org/abs/2611.37679v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.AR",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/chiparc-auditable-multi-agent-rtl-generation-repair",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37618v1",
+    "title": "Recombination without composition leads to systematic limits of meta-learned neural networks for compositionality",
+    "authors": "Hannah Willkomm, Tim Woydt, Antonia W\u00fcst, Moritz Willig, Kristian Kersting...",
+    "url": "https://arxiv.org/abs/2611.37618v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/recombination-without-composition-leads-to-systematic",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.37471v1",
+    "title": "Scaling Laws for LLM Memory Sparsity",
+    "authors": "Maciej Stefaniak, Romain Lepert, Mart Van Baalen, Rob Hesselink, Paul N. Whatmough...",
+    "url": "https://arxiv.org/abs/2611.37471v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/scaling-laws-for-llm-memory-sparsity",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.37452v1",
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "authors": "Yan Shu, Thomas De Min, Moreno D'Inc\u00e0, Massimiliano Mancini, Paolo Rota",
+    "url": "https://arxiv.org/abs/2611.37452v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-does-temporal-grounding-help-video",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.37385v1",
+    "title": "Reconciling Conflicting Signals in LLM Post-Training",
+    "authors": "Zhouyang Yu, Shiqi Liu, Zeyu He, Feihong Zhang, Jing Su...",
+    "url": "https://arxiv.org/abs/2611.37385v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-27",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/reconciling-conflicting-signals-in-llm-post-training",
+    "skill_category": "nlp-llm"
   }
 ]

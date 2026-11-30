@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 
 CATEGORIES = ['cs.AI', 'cs.NE', 'cs.LG', 'q-bio.NC', 'cs.MA']
 cat_query = '+OR+'.join([f'cat:{c}' for c in CATEGORIES])
-url = f'http://export.arxiv.org/api/query?search_query={cat_query}&sortBy=submittedDate&sortOrder=descending&max_results=100'
+url = f'https://export.arxiv.org/api/query?search_query={cat_query}&sortBy=submittedDate&sortOrder=descending&max_results=300'
 
 NS = {'atom': 'http://www.w3.org/2005/Atom', 'arxiv': 'http://arxiv.org/schemas/atom'}
 

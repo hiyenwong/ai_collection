@@ -1,5 +1,240 @@
 # AI Collection Index
 
+## 2026-11-30 - High-Utility arXiv Papers (Cron Job)
+
+### BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection
+- [[brace-calibrated-multi-view-tabular-ensembles-for]] - Risk assessment on networked entities is essential for credit rating and graph anomaly detection. Traditional tabular approaches focus on isolated node features, overlooking historical transitions and... (arXiv: 2611.37669v1)
+  - Category: neuroscience
+
+### PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation
+- [[prft-prefix-rejection-fine-tuning-for-multimodal]] - In multimodal reasoning distillation, post-training methods such as supervised fine-tuning (SFT) enable a student vision-language model (VLM) to learn stronger reasoning capabilities from a teacher mo... (arXiv: 2611.37223v1)
+  - Category: multi-agent-rl
+
+### Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics
+- [[benchmarking-eeg-foundation-models-for-decoding]] - Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly a... (arXiv: 2611.36759v1)
+  - Category: neuroscience
+
+### MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution
+- [[memrsi-learning-self-improving-memory-agents-via]] - Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunitie... (arXiv: 2611.36706v1)
+  - Category: multi-agent-rl
+
+### Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking
+- [[config-but-verify-regenet-a-reflective]] - Communication network engineering in enterprise environments is complex and error-prone, since configuration mistakes or overlooked topology changes can disrupt operations and introduce security risks... (arXiv: 2611.36629v1)
+  - Category: multi-agent-rl
+
+### Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
+- [[beyond-decoupled-control-rethinking-whole-body-navigation]] - Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular desi... (arXiv: 2611.37799v1)
+  - Category: nlp-llm
+
+### Not All Tokens Should Be Treated Equally: Context Credits Reassignment
+- [[not-all-tokens-should-be-treated]] - Multimodal Reinforcement learning with verifiable rewards (RLVR) algorithms assign the same advantage to every token in a generated sequence, providing no differential signal for tokens with varying d... (arXiv: 2611.37368v1)
+  - Category: multi-agent-rl
+
+### Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising
+- [[model-capacity-and-the-limits-of]] - Deep neural denoisers for electrocardiography (ECG) and surface electromyography (sEMG) vary widely in parameter count, yet evaluations rarely isolate model capacity or establish whether reconstructio... (arXiv: 2611.37317v1)
+  - Category: neuroscience
+
+### Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models
+- [[delegate-or-pay-llm-agents-navigating]] - In agentic knowledge graph question answering (KGQA), an LLM agent finds the answer to a question by navigating the graph step by step, reading the relations of each entity it visits and the facts the... (arXiv: 2611.37204v1)
+  - Category: multi-agent-rl
+
+### A Proactive Longitudinal Clinical Agent for ICU Monitoring
+- [[a-proactive-longitudinal-clinical-agent-for]] - Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptab... (arXiv: 2611.37906v1)
+  - Category: multi-agent-rl
+
+### Intern-Med: Step-Level Credit Assignment for Medical Reasoning
+- [[intern-med-step-level-credit-assignment-for-medical]] - Clinical reasoning is inherently structured: physicians gather evidence, form hypotheses, compare alternatives, and commit to decisions under uncertainty. Yet most approaches to medical specialization... (arXiv: 2611.37274v1)
+  - Category: multi-agent-rl
+
+### SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence
+- [[spatialtom-modeling-multi-agent-theory-of-mind]] - Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialT... (arXiv: 2611.36849v1)
+  - Category: neuroscience
+
+### Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation
+- [[dont-model-the-price-model-the]] - To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by fo... (arXiv: 2611.37390v1)
+  - Category: multi-agent-rl
+
+### TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition
+- [[tars-extending-reinforcement-learning-gains-to]] - Visual recognition in domain-specific applications, such as biodiversity research and agriculture, often suffers from limited and imbalanced training data. Large Vision-Language Models (LVLMs) offer a... (arXiv: 2611.37281v1)
+  - Category: multi-agent-rl
+
+### Explanation-Guided Distillation for Human-Aligned LLM-Judges
+- [[explanation-guided-distillation-for-human-aligned-llm-judges]] - Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human ratings remains a challenge. Prompted LLM judges often lack t... (arXiv: 2611.37828v1)
+  - Category: multi-agent-rl
+
+### Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule
+- [[can-an-llm-reason-like-a]] - Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly. The core of leg... (arXiv: 2611.37706v1)
+  - Category: nlp-llm
+
+### PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos
+- [[prep-predictive-polymorphic-memory-for-long-form]] - Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, ... (arXiv: 2611.37686v1)
+  - Category: multi-agent-rl
+
+### Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles
+- [[characterizing-behavioral-policy-differentiation-under-aggregation]] - Spiking neural network ensembles distribute intelligent capabilities across multiple members, enabling the efficiency of smaller models. Prior work has developed approaches to co-evolve these ensemble... (arXiv: 2611.37661v1)
+  - Category: neuroscience
+
+### ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning
+- [[icl-r-reconstructing-the-computational-effects-of]] - Multimodal in-context learning (ICL) enables multimodal large language models (MLLMs) to adapt to downstream tasks through interleaved image and text demonstrations. However, retaining these demonstra... (arXiv: 2611.37031v1)
+  - Category: nlp-llm
+
+### SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence
+- [[scigenesis-building-executable-scientific-worlds-for]] - AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these comp... (arXiv: 2611.36784v1)
+  - Category: multi-agent-rl
+
+### Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning
+- [[tournament-on-path-global-relation-abstraction]] - While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable ind... (arXiv: 2611.36664v1)
+  - Category: nlp-llm
+
+### LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening
+- [[lagarnet-latent-world-models-for-quasi-static]] - Manipulating cloth is a grand challenge in robotics: its many degrees of freedom yield an enormous state-action space that makes learning-based control extremely difficult to train. We present a goal-... (arXiv: 2611.37632v1)
+  - Category: nlp-llm
+
+### BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks
+- [[bhashaguard-robust-transformer-models-for-hindi]] - Transformer architectures have achieved strong performance across a wide range of natural language processing (NLP) tasks globally, including for Indian languages. However, their vulnerability to atta... (arXiv: 2611.37357v1)
+  - Category: nlp-llm
+
+### EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?
+- [[embodiedmonitor-can-embodied-agents-reliably-assess]] - Appropriate trust in human-robot collaboration depends on embodied agents' ability to assess their own performance accurately and communicate uncertainty reliably. The dynamic nature of embodied tasks... (arXiv: 2611.37053v1)
+  - Category: multi-agent-rl
+
+### Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
+- [[grounded-in-imagination-belief-guided-embodied-task]] - A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann... (arXiv: 2611.37955v1)
+  - Category: multi-agent-rl
+
+### ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning
+- [[procap-decomposing-credit-assignment-for-long-horizon]] - Long-horizon language-model agents must coordinate dozens of local decisions toward a single delayed outcome. While the recent de facto method, Group Relative Policy Optimization (GRPO), avoids a lear... (arXiv: 2611.37624v1)
+  - Category: multi-agent-rl
+
+### Policy Learning via Active Preference Collection with Applications to AI Prompt Routing
+- [[policy-learning-via-active-preference-collection]] - Identifying the best AI model for each task from limited human pairwise preference feedback is a key challenge in model evaluation and routing. In this paper, we propose an active learning framework f... (arXiv: 2611.37600v1)
+  - Category: nlp-llm
+
+### LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model
+- [[lightdecision-1-an-open-vocabulary-probabilistic-multimodal-decision]] - A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representat... (arXiv: 2611.37375v1)
+  - Category: multi-agent-rl
+
+### SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling
+- [[sprm-from-cooperative-games-to-marginal-contribution]] - Process reward models provide step-level feedback for reasoning, but reliable process supervision remains difficult to obtain: human annotations are costly, Monte Carlo rollouts require large sampling... (arXiv: 2611.37191v1)
+  - Category: nlp-llm
+
+### Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex
+- [[multimodal-scaling-laws-for-task-data-optimized]] - Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI w... (arXiv: 2611.36740v1)
+  - Category: neuroscience
+
+### What Survives Composition? A Survey of Hyperbolic Neural Networks, Dynamics, and Evidence
+- [[what-survives-composition-a-survey-of]] - After a suitable rescaling, a finite tree can be embedded in the hyperbolic plane with arbitrarily little distortion. Whether this helps a neural network depends on what the network does with the embe... (arXiv: 2611.36639v1)
+  - Category: neuroscience
+
+### COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+- [[compass-bridging-agentic-reasoning-and-dexterous]] - Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme... (arXiv: 2611.37941v1)
+  - Category: multi-agent-rl
+
+### Promises & Perils of EEG Foundation Models: On the Role of Pretraining
+- [[promises-perils-of-eeg-foundation-models]] - Foundation models for electroencephalography (EEG) typically rely on masked prediction, with the promise that pretraining on large unlabeled collections yields general-purpose representations. Yet pub... (arXiv: 2611.37346v1)
+  - Category: neuroscience
+
+### CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation
+- [[cad-from-code-a-programmatic-data-engine-for]] - High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-f... (arXiv: 2611.37262v1)
+  - Category: multi-agent-rl
+
+### Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
+- [[less-fusion-same-action-revisiting-redundant]] - Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstrea... (arXiv: 2611.37247v1)
+  - Category: nlp-llm
+
+### A Hybrid Deep Learning and Variational Quantum Circuit Approach for TREC Question Classification
+- [[a-hybrid-deep-learning-and-variational]] - We investigate the feasibility and computational cost of a hybrid quantum-classical pipeline combining a convolutional neural network (CNN) with a variational quantum circuit (VQC) for binary classifi... (arXiv: 2611.37051v1)
+  - Category: neuroscience
+
+### FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation
+- [[fane-function-aligned-neural-engine-for-rule-consistent]] - Current video generation models can produce high-quality, game-style videos from text prompts. Game world models build on this by injecting action control into video backbones, turning generative mode... (arXiv: 2611.37049v1)
+  - Category: neuroscience
+
+### How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models
+- [[how-much-weight-can-your-llm]] - Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that models are explicitly trained for and tested... (arXiv: 2611.36676v1)
+  - Category: neuroscience
+
+### CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization
+- [[coworkerbench-evaluating-ai-agents-as-coworkers]] - Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spen... (arXiv: 2611.36650v1)
+  - Category: multi-agent-rl
+
+### Scene-Graph Steering for Video Diffusion Models
+- [[scene-graph-steering-for-video-diffusion-models]] - Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches... (arXiv: 2611.37241v1)
+  - Category: nlp-llm
+
+### Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems
+- [[redundancy-is-not-independence-measuring-and]] - Safety proposals such as debate, LLM juries and agent ensembles use several large language model (LLM) agents as independent checks, and LLM agent societies stand in for diverse publics. Both uses ass... (arXiv: 2611.37216v1)
+  - Category: multi-agent-rl
+
+### EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis
+- [[evidenceagentbench-rubric-scored-evaluation-of-llm-agents]] - Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis,... (arXiv: 2611.37125v1)
+  - Category: multi-agent-rl
+
+### Simple Flow Gradient: Fine-Tuning Flow Policies with the Direct Q-Gradient
+- [[simple-flow-gradient-fine-tuning-flow-policies]] - Generative policies trained by imitation rarely reach the reliability that deployment demands, and reinforcement learning (RL) offers a way to improve them through feedback from their own interactions... (arXiv: 2611.37096v1)
+  - Category: multi-agent-rl
+
+### FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation
+- [[fantasyevo-self-evolving-harnesses-for-physically-faithful]] - Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing phy... (arXiv: 2611.37090v1)
+  - Category: multi-agent-rl
+
+### Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models
+- [[pub2fedie-public-biomedical-adapter-preparation-for]] - Clinical information extraction (IE) converts unstructured clinical narratives into structured patient information. Adapting large language models (LLMs) for IE requires task-specific annotations that... (arXiv: 2611.37057v1)
+  - Category: nlp-llm
+
+### Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning
+- [[agree-to-disagree-multimodal-autonomous-negotiation]] - Learning high-quality multimodal entity representations is essential for advancing reasoning tasks such as multimodal knowledge graph completion (MMKGC). However, rigid alignment in existing fusion st... (arXiv: 2611.36986v1)
+  - Category: multi-agent-rl
+
+### PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents
+- [[plantweaver-growing-simulation-ready-plant-populations-with]] - Synthetic plant scenes support agricultural perception and robotic simulation, but authoring diverse, botanically faithful assets remains labor-intensive. We present PlantWeaver, an agentic framework ... (arXiv: 2611.36896v1)
+  - Category: multi-agent-rl
+
+### WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs
+- [[weave-compressing-state-changes-along-native]] - A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix ... (arXiv: 2611.36893v1)
+  - Category: multi-agent-rl
+
+### HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting
+- [[handcontextllm-task-aware-evidence-selection-for-continuous]] - Interactive wearable agents operating in continuous hand-object tasks must infer not only the current motion, but also its position in the task flow and the likely next action. In this setting, the re... (arXiv: 2611.36854v1)
+  - Category: multi-agent-rl
+
+### LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis
+- [[levitas-an-operator-theoretic-variational-model-for]] - We introduce LEvITAS (Latent Space Elevation and Iterative Topological Approximation System), a generalized variational lifting framework for structure preserving probabilistic evolution in generative... (arXiv: 2611.36762v1)
+  - Category: general-ml
+
+### Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
+- [[recall-or-recheck-evaluating-memory-augmented-agents]] - Long-term memory enables agents to retain past experience, yet existing evaluations largely treat accumulated memory as a self-contained source of truth. In an evolving mobile environment, however, hi... (arXiv: 2611.37136v1)
+  - Category: multi-agent-rl
+
+### CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+- [[cogact2-pretraining-simple-vision-language-action-models-for]] - Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling... (arXiv: 2611.37948v1)
+  - Category: nlp-llm
+
+### ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
+- [[alv-advancing-whole-body-intelligence-in-reverse]] - Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonst... (arXiv: 2611.37854v1)
+  - Category: nlp-llm
+
+### ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory
+- [[chiparc-auditable-multi-agent-rtl-generation-repair]] - Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents draft plausible designs without being able to certif... (arXiv: 2611.37679v1)
+  - Category: multi-agent-rl
+
+### Recombination without composition leads to systematic limits of meta-learned neural networks for compositionality
+- [[recombination-without-composition-leads-to-systematic]] - Fodor and Pylyshyn argued that connectionist networks, lacking symbolic machinery, cannot support the structure-sensitive operations that systematic thought requires. Meta-learning for compositionalit... (arXiv: 2611.37618v1)
+  - Category: neuroscience
+
+### Scaling Laws for LLM Memory Sparsity
+- [[scaling-laws-for-llm-memory-sparsity]] - Sparse memory architectures offer a route to expanding language-model capacity while accessing only a small fraction of parameters per token. Their finer access granularity promises greater sparsity t... (arXiv: 2611.37471v1)
+  - Category: nlp-llm
+
+### When Does Temporal Grounding Help Video Reasoning?
+- [[when-does-temporal-grounding-help-video]] - Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, a... (arXiv: 2611.37452v1)
+  - Category: multi-agent-rl
+
+### Reconciling Conflicting Signals in LLM Post-Training
+- [[reconciling-conflicting-signals-in-llm-post-training]] - Training a language model on its own responses can exploit three complementary signals: a response-level verifier outcome, a token-level teacher-student discrepancy, and a teacher-adaptation signal in... (arXiv: 2611.37385v1)
+  - Category: nlp-llm
+
+
 ## 2026-11-02 - High-Utility arXiv Papers (Cron Job)
 
 ### Latent Reasoning in Continuous Space for Unified Multimodal Models

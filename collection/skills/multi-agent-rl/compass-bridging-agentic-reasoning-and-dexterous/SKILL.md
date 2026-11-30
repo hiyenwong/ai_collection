@@ -1,0 +1,30 @@
+---
+name: compass-bridging-agentic-reasoning-and-dexterous
+description: "COMPASS: Bridging Agentic Reasoning and Dexterous ..."
+tags: [cs.RO, cs.AI, cs.CV]
+source: arxiv
+arxiv_id: 2611.37941v1
+utility: 0.89
+published: 2026-11-27
+---
+
+# COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
+
+**Authors:** Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai...
+**Published:** 2026-11-27
+**arXiv:** [2611.37941v1](https://arxiv.org/abs/2611.37941v1)
+**Categories:** cs.RO, cs.AI, cs.CV
+**Utility Score:** 0.89
+
+## Abstract
+
+Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io
+
+## Key Contributions
+
+- Novel research in cs.RO, cs.AI
+- Published 2026-11-27
+
+## Activation
+
+compass, bridging, agentic, reasoning, dexterous, policies, compiled, task, fields
