@@ -15481,5 +15481,473 @@
     "published": "2026-11-27",
     "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/reconciling-conflicting-signals-in-llm-post-training",
     "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.41395v1",
+    "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+    "authors": "Qingsen Ma, Dianyun Wang, Jiahong Liu, Yaoye Wang, Irwin King",
+    "url": "https://arxiv.org/abs/2611.41395v1",
+    "utility": 0.96,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/headmem-turning-an-llms-retrieval-heads",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41382v1",
+    "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+    "authors": "Maryem Jlassi, Hadi Hasan, Ali Chehab",
+    "url": "https://arxiv.org/abs/2611.41382v1",
+    "utility": 0.95,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/deterministic-conflict-resolution-for-shared-memory",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40944v1",
+    "title": "Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon",
+    "authors": "Xihai Wang, Weibu Kong",
+    "url": "https://arxiv.org/abs/2611.40944v1",
+    "utility": 0.94,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/local-first-rsi-deterministic-verifier-self-improvement-loops-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41420v1",
+    "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+    "authors": "Xiangyuan Xue, Yifan Zhou, Shengji Tang, Zidong Wang, Zeyu Lu...",
+    "url": "https://arxiv.org/abs/2611.41420v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/suffice-densifying-supervision-for-context-compaction",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41901v1",
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang...",
+    "url": "https://arxiv.org/abs/2611.41901v1",
+    "utility": 0.92,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/envopt-closed-loop-environment-optimization-for-agent",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41723v1",
+    "title": "The second half of harness design: from agents to Bots",
+    "authors": "Zehua Zeng, Mengchen Wang, Yuesong Ch\u00e9rie Ding, Yingcheng Wu",
+    "url": "https://arxiv.org/abs/2611.41723v1",
+    "utility": 0.91,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/the-second-half-of-harness-design",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41080v1",
+    "title": "Local credit assignment through short-term synaptic states in spiking networks",
+    "authors": "Mauricio A. Diaz, Janina Hesse",
+    "url": "https://arxiv.org/abs/2611.41080v1",
+    "utility": 0.91,
+    "categories": [
+      "q-bio.NC",
+      "cs.NE"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/local-credit-assignment-through-short-term-synaptic",
+    "skill_category": "neuroscience"
+  },
+  {
+    "id": "2611.40631v1",
+    "title": "MASA: Multi-Agent Asynchronous Structural Adaptation for Efficient Heterogeneous Agent Systems",
+    "authors": "Fulin Lin, Yuqing Huang, Zhaofen Wu, Ling Liu, Hongwei Wang",
+    "url": "https://arxiv.org/abs/2611.40631v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.CL",
+      "cs.MA"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/masa-multi-agent-asynchronous-structural-adaptation-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40860v1",
+    "title": "GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs",
+    "authors": "Zeyu Zhang, Shuai Nie, Xinyuan Zhang, Chen Jiao, Jie Ding...",
+    "url": "https://arxiv.org/abs/2611.40860v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/gistpilot-gist-trace-guided-adaptive-memory-access-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41580v1",
+    "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+    "authors": "Junhan Shi, Qiyi Wang, Zhenning Shi, Xiongwei Wu, Ming Ma...",
+    "url": "https://arxiv.org/abs/2611.41580v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/omnimembench-towards-scalable-evaluation-of-long-term",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40817v1",
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+    "authors": "Qize Yu, Hanzhen Zhang, Yue Chen, Jiarui Lu, Tianxing Chen...",
+    "url": "https://arxiv.org/abs/2611.40817v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/codingdino-learning-to-represent-what-we",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40700v1",
+    "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+    "authors": "Genliang Zhu, Ziyuan Wang, Xiaobo Chen, Chu Wang",
+    "url": "https://arxiv.org/abs/2611.40700v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/agibenchmark-evaluating-general-purpose-ai-agents-in",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41278v1",
+    "title": "SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?",
+    "authors": "Feng Chen, Binbin Liu, Wenhan Han, Yin Zheng",
+    "url": "https://arxiv.org/abs/2611.41278v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/swe-gpu-bench-can-language-models-solve-real-world",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40914v1",
+    "title": "Access Control for Agentic AI: From Permissions to Effects",
+    "authors": "Feng Wei, Guojun Xiong",
+    "url": "https://arxiv.org/abs/2611.40914v1",
+    "utility": 0.9,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/access-control-for-agentic-ai-from",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41270v1",
+    "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+    "authors": "Huizu Lin, Tao Huang, Peixi Wu, Chengkai Huang, Zijie Liu...",
+    "url": "https://arxiv.org/abs/2611.41270v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/wmem-learning-to-remember-by-modeling",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41874v1",
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "authors": "Ben Krause",
+    "url": "https://arxiv.org/abs/2611.41874v1",
+    "utility": 0.89,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/millie-2-streaming-a-177-billion-parameter-language",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40679v1",
+    "title": "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning",
+    "authors": "Tiancheng Li, Qingyong Li, Minze Chen, ZhiCheng Yan, Yang Liu...",
+    "url": "https://arxiv.org/abs/2611.40679v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/bridging-the-modality-gap-in-kv-cache",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40954v1",
+    "title": "Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory",
+    "authors": "Beichen Huang, Zongxi Li, Haoran Xie",
+    "url": "https://arxiv.org/abs/2611.40954v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/compare-before-you-pack-single-pass-joint",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41123v1",
+    "title": "PRISM: A Personalized Dual-Memory Self-Evolving Framework",
+    "authors": "Qijia Zhuang, Xueming Han, Jiaheng Liu, Yuyao Zhang, Fanyu Meng...",
+    "url": "https://arxiv.org/abs/2611.41123v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/prism-a-personalized-dual-memory-self-evolving-framework",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40844v1",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "authors": "Weizhi Zhang, Wei-Chieh Huang, Yueqing Liang, Liwei Jiang, Zhengxiang Wang...",
+    "url": "https://arxiv.org/abs/2611.40844v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/jarvis-bench-benchmarking-personal-intelligence-agents-on",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41440v1",
+    "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+    "authors": "Xiangdong Zhang, Wenhan Li, Kevin Lu, Jishnu Mittapalli, Joel Mire...",
+    "url": "https://arxiv.org/abs/2611.41440v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/survaival-measuring-self-preservation-in-multi-turn-tool-using",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41000v1",
+    "title": "Abstractions for Scaling Reinforcement Learning in JAX",
+    "authors": "Noah Farr",
+    "url": "https://arxiv.org/abs/2611.41000v1",
+    "utility": 0.88,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/abstractions-for-scaling-reinforcement-learning-in",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41691v1",
+    "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+    "authors": "Olabode Ajenifujah, Zhiqiao Dong, Baris Erol, Hassan Ghassemi-Armaki, Alp Ozdemir...",
+    "url": "https://arxiv.org/abs/2611.41691v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/orchestration-reliability-and-failure-modes-of",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40794v1",
+    "title": "MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory",
+    "authors": "Kaiyan Lei, Jiayi Wang, Yuxuan chen, Kun Shao, Xule Liu...",
+    "url": "https://arxiv.org/abs/2611.40794v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/memrr-benchmarking-cross-modal-referential-reasoning-in",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41281v1",
+    "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+    "authors": "Zhichao Liu, Haining Yu, Wenbo Pan, Xiang Li, Wenting Zhang...",
+    "url": "https://arxiv.org/abs/2611.41281v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI",
+      "cs.CR",
+      "cs.SE"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/jailfloweval-a-workflow-safety-benchmark-for-llm-driven",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41288v1",
+    "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+    "authors": "Sophia Y. Liu, Xiang Li",
+    "url": "https://arxiv.org/abs/2611.41288v1",
+    "utility": 0.87,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/biomed-harness-a-traceable-self-improving-agentic",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40719v1",
+    "title": "When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?",
+    "authors": "Junda He, Xiangyu Shan, Jieke Shi, Yunbo Lyu, Gou Tan...",
+    "url": "https://arxiv.org/abs/2611.40719v1",
+    "utility": 0.86,
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-agreement-hides-disagreement-are-we",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41434v1",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "authors": "Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi...",
+    "url": "https://arxiv.org/abs/2611.41434v1",
+    "utility": 0.86,
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CR",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/agentdog2-an-efficient-alignment-framework-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40947v1",
+    "title": "TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents",
+    "authors": "Yang Xu, Shaohang Wei, Yongcan Yu, Houfeng Wang, Kai Ming Ting...",
+    "url": "https://arxiv.org/abs/2611.40947v1",
+    "utility": 0.86,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/tar-tool-attributed-regularization-for-search-efficient-multimodal",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41820v1",
+    "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+    "authors": "Ke Zhang, Pengzhen Lin, Zhouxing Shi, Maziar Raissi",
+    "url": "https://arxiv.org/abs/2611.41820v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/a-self-hosted-time-budgeted-agent-for-lean",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41099v1",
+    "title": "Switchback: A Long-Horizon Agent System for Ultrarunning Training",
+    "authors": "Romain Lacombe",
+    "url": "https://arxiv.org/abs/2611.41099v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/switchback-a-long-horizon-agent-system-for",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.41747v1",
+    "title": "T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty",
+    "authors": "Carlo Malagnino, Xiaoyu Liang, Aliai Eusebi, Virginia Ceccatelli, Tobias Braun...",
+    "url": "https://arxiv.org/abs/2611.41747v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/t-lens-explainable-tool-call-withholding-beyond-uncertainty",
+    "skill_category": "nlp-llm"
+  },
+  {
+    "id": "2611.41293v1",
+    "title": "Knowing is not using: controlling reactivity in a repeated trust game",
+    "authors": "Veronica Sanz",
+    "url": "https://arxiv.org/abs/2611.41293v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/knowing-is-not-using-controlling-reactivity",
+    "skill_category": "multi-agent-rl"
+  },
+  {
+    "id": "2611.40842v1",
+    "title": "The Context Flywheel: Growing an Enterprise Security Brain from Its Own Investigations",
+    "authors": "Boris Plotnikov, Ben Benhemo, Gal Engelberg, Leon Goldberg",
+    "url": "https://arxiv.org/abs/2611.40842v1",
+    "utility": 0.85,
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "published": "2026-11-30",
+    "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/the-context-flywheel-growing-an-enterprise",
+    "skill_category": "neuroscience"
   }
 ]

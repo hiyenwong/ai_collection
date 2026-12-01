@@ -1,5 +1,144 @@
 # AI Collection Index
 
+## 2026-12-01 - High-Utility arXiv Papers (Cron Job)
+
+### HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question
+- [[headmem-turning-an-llms-retrieval-heads]] - Documents, codebases and agent histories are read long before their questions arrive and are then queried many times. Their memory may serve any later question. Compressing the KV cache before the que... (arXiv: 2611.41395v1)
+  - Category: multi-agent-rl
+
+### Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems
+- [[deterministic-conflict-resolution-for-shared-memory]] - Multi-agent language model systems increasingly rely on shared, persistent memory to coordinate specialized agents, yet existing memory mechanisms provide limited support for resolving contradictory w... (arXiv: 2611.41382v1)
+  - Category: multi-agent-rl
+
+### Local-First RSI: Deterministic-Verifier Self-Improvement Loops for LLM Agents on Apple Silicon
+- [[local-first-rsi-deterministic-verifier-self-improvement-loops-for]] - Self-improvement loops for LLM agents--propose an edit, evaluate, keep if better--have only been shown with cloud frontier models as optimizer and LLM-judge, human, or RL-executor graders. We present ... (arXiv: 2611.40944v1)
+  - Category: multi-agent-rl
+
+### SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation
+- [[suffice-densifying-supervision-for-context-compaction]] - Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn m... (arXiv: 2611.41420v1)
+  - Category: multi-agent-rl
+
+### EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+- [[envopt-closed-loop-environment-optimization-for-agent]] - Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic... (arXiv: 2611.41901v1)
+  - Category: multi-agent-rl
+
+### The second half of harness design: from agents to Bots
+- [[the-second-half-of-harness-design]] - The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, ... (arXiv: 2611.41723v1)
+  - Category: multi-agent-rl
+
+### Local credit assignment through short-term synaptic states in spiking networks
+- [[local-credit-assignment-through-short-term-synaptic]] - Short-term synaptic plasticity (STP) gives spiking networks a memory, because the transient state of a synapse retains a trace of past spikes. To use this memory for a task with delayed outcomes, lear... (arXiv: 2611.41080v1)
+  - Category: neuroscience
+
+### MASA: Multi-Agent Asynchronous Structural Adaptation for Efficient Heterogeneous Agent Systems
+- [[masa-multi-agent-asynchronous-structural-adaptation-for]] - While Multi-Agent Systems (MAS) exhibit superior reasoning capabilities, their deployment is hindered by prohibitive inference latency and token costs. Existing optimization methods typically decouple... (arXiv: 2611.40631v1)
+  - Category: multi-agent-rl
+
+### GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs
+- [[gistpilot-gist-trace-guided-adaptive-memory-access-for]] - External memory systems give large language models (LLMs) access to long user histories, but keep memory outside the model: before retrieval, the model lacks a holistic view of the user and cannot dec... (arXiv: 2611.40860v1)
+  - Category: multi-agent-rl
+
+### OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory
+- [[omnimembench-towards-scalable-evaluation-of-long-term]] - Multimodal agents that interact with users over days or months must remember not only what was said, but also what was shown, heard, and played. Current memory benchmarks offer limited modality covera... (arXiv: 2611.41580v1)
+  - Category: multi-agent-rl
+
+### CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning
+- [[codingdino-learning-to-represent-what-we]] - Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing im... (arXiv: 2611.40817v1)
+  - Category: multi-agent-rl
+
+### AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments
+- [[agibenchmark-evaluating-general-purpose-ai-agents-in]] - Stateful AI agents must complete tasks despite revised information and uncertain operation outcomes. AGIBenchmark evaluates these capabilities on twenty-four original synthetic task families in eight ... (arXiv: 2611.40700v1)
+  - Category: multi-agent-rl
+
+### SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?
+- [[swe-gpu-bench-can-language-models-solve-real-world]] - Existing benchmarks for GPU programming with language models evaluate whether a model can generate an isolated kernel, operator, or standalone CUDA program. Most GPU software, however, is developed in... (arXiv: 2611.41278v1)
+  - Category: multi-agent-rl
+
+### Access Control for Agentic AI: From Permissions to Effects
+- [[access-control-for-agentic-ai-from]] - AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that p... (arXiv: 2611.40914v1)
+  - Category: multi-agent-rl
+
+### WMem: Learning to Remember by Modeling Memory Dynamics with World Models
+- [[wmem-learning-to-remember-by-modeling]] - Large language model (LLM) agents require persistent memory for extended interactions, yet existing memory-update methods struggle to preserve useful information reliably. Heuristic strategies may dis... (arXiv: 2611.41270v1)
+  - Category: multi-agent-rl
+
+### Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
+- [[millie-2-streaming-a-177-billion-parameter-language]] - Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 1... (arXiv: 2611.41874v1)
+  - Category: multi-agent-rl
+
+### Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning
+- [[bridging-the-modality-gap-in-kv-cache]] - Inter-agent communication has become a key factor for the efficiency of growing multi-agent systems. KV-cache communication has recently emerged as a promising alternative, as it avoids the computatio... (arXiv: 2611.40679v1)
+  - Category: multi-agent-rl
+
+### Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory
+- [[compare-before-you-pack-single-pass-joint]] - Long-term conversational agents answer queries over hundreds of sessions where few turns support the answer. Verbatim retrieval scores turns individually for topical relevance, missing state updates, ... (arXiv: 2611.40954v1)
+  - Category: multi-agent-rl
+
+### PRISM: A Personalized Dual-Memory Self-Evolving Framework
+- [[prism-a-personalized-dual-memory-self-evolving-framework]] - Large language model (LLM)-based agents increasingly rely on external memory to support long-horizon, user-centric interactions. However, most existing memory frameworks treat memory as a static store... (arXiv: 2611.41123v1)
+  - Category: multi-agent-rl
+
+### JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
+- [[jarvis-bench-benchmarking-personal-intelligence-agents-on]] - Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipa... (arXiv: 2611.40844v1)
+  - Category: multi-agent-rl
+
+### SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents
+- [[survaival-measuring-self-preservation-in-multi-turn-tool-using]] - AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their w... (arXiv: 2611.41440v1)
+  - Category: multi-agent-rl
+
+### Abstractions for Scaling Reinforcement Learning in JAX
+- [[abstractions-for-scaling-reinforcement-learning-in]] - Reinforcement learning (RL) is no longer confined to games and simulated control but has become central to the post-training of large language and vision-language-action models. We present boonta, a d... (arXiv: 2611.41000v1)
+  - Category: multi-agent-rl
+
+### Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support
+- [[orchestration-reliability-and-failure-modes-of]] - Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring ... (arXiv: 2611.41691v1)
+  - Category: multi-agent-rl
+
+### MemRR: Benchmarking Cross-Modal Referential Reasoning in Long-Term Multimodal Memory
+- [[memrr-benchmarking-cross-modal-referential-reasoning-in]] - With the advancement of multimodal agents, existing benchmarks primarily focus on fact retrieval and aggregation, overlooking whether agents can maintain persistent associations among objects or event... (arXiv: 2611.40794v1)
+  - Category: multi-agent-rl
+
+### JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows
+- [[jailfloweval-a-workflow-safety-benchmark-for-llm-driven]] - Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat ... (arXiv: 2611.41281v1)
+  - Category: multi-agent-rl
+
+### BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics
+- [[biomed-harness-a-traceable-self-improving-agentic]] - Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured se... (arXiv: 2611.41288v1)
+  - Category: multi-agent-rl
+
+### When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?
+- [[when-agreement-hides-disagreement-are-we]] - Software engineering (SE) studies often evaluate large language model (LLM) judges by measuring agreement with a single pooled human label. When human raters disagree, interpreting that score requires... (arXiv: 2611.40719v1)
+  - Category: multi-agent-rl
+
+### AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
+- [[agentdog2-an-efficient-alignment-framework-for]] - Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient fram... (arXiv: 2611.41434v1)
+  - Category: multi-agent-rl
+
+### TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents
+- [[tar-tool-attributed-regularization-for-search-efficient-multimodal]] - External search helps multimodal agents answer questions beyond their parametric knowledge, yet excessive retrieval inflates tool-use costs. Penalizing search costs during training reduces call freque... (arXiv: 2611.40947v1)
+  - Category: multi-agent-rl
+
+### A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model
+- [[a-self-hosted-time-budgeted-agent-for-lean]] - We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (i... (arXiv: 2611.41820v1)
+  - Category: multi-agent-rl
+
+### Switchback: A Long-Horizon Agent System for Ultrarunning Training
+- [[switchback-a-long-horizon-agent-system-for]] - Preparing for an ultratrail race is a months-long experiment in physiological adaptation. Training decisions must account for long-term goals, fitness gains, short-term fatigue, recovery, illness, wea... (arXiv: 2611.41099v1)
+  - Category: multi-agent-rl
+
+### T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty
+- [[t-lens-explainable-tool-call-withholding-beyond-uncertainty]] - Large language models (LLMs) increasingly act through tools, enabling them to retrieve information and interact with external systems. Reliable tool use requires LLMs to recognize when none of the ava... (arXiv: 2611.41747v1)
+  - Category: nlp-llm
+
+### Knowing is not using: controlling reactivity in a repeated trust game
+- [[knowing-is-not-using-controlling-reactivity]] - An internal representation can track a changing environment accurately without driving a commensurate change in behavior. Here, we demonstrate this decoupling in a repeated trust game and show how tar... (arXiv: 2611.41293v1)
+  - Category: multi-agent-rl
+
+### The Context Flywheel: Growing an Enterprise Security Brain from Its Own Investigations
+- [[the-context-flywheel-growing-an-enterprise]] - Security agents increasingly investigate an organization through an enterprise security brain, a context layer: a shared model of its assets and their relationships, built in advance so agents do not ... (arXiv: 2611.40842v1)
+  - Category: neuroscience
+
+
 ## 2026-11-30 - High-Utility arXiv Papers (Cron Job)
 
 ### BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection
