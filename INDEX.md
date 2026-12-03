@@ -1,4 +1,203 @@
 # AI Collection Index
+
+## 2026-12-03 - High-Utility arXiv Papers (Cron Job)
+
+### LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems
+- [[latentcommbench-benchmarking-and-diagnosing-latent-communication]] - While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text commun... (arXiv: 2612.03355v1)
+  - Category: multi-agent-rl
+
+### MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation
+- [[metricbridge-metric-state-readout-from-a]] - Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state... (arXiv: 2612.03290v1)
+  - Category: multi-agent-rl
+
+### Abductive Real-Crash Elicitation for Egocentric Safe Planning
+- [[abductive-real-crash-elicitation-for-egocentric-safe]] - The pursuit of zero accidents has always been the relentless goal of self-driving systems. Recent efforts are almost immersed in long-tailed and safety-critical scenarios, learning defensive driving s... (arXiv: 2612.03231v1)
+  - Category: nlp-llm
+
+### DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring
+- [[dog-sniffing-out-overconfidence-in-llm]] - The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly trea... (arXiv: 2612.03206v1)
+  - Category: multi-agent-rl
+
+### AfterMath: Predicting 3D World Motion from Human and Robot Actions
+- [[aftermath-predicting-3d-world-motion-from]] - Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i... (arXiv: 2612.04328v1)
+  - Category: nlp-llm
+
+### RACE: Rule-evolving Agentic Context Engineering
+- [[race-rule-evolving-agentic-context-engineering]] - Large language model agents can solve increasingly complex tool-using tasks, yet adapting them to specialized domains remains difficult when model weights are fixed and task-specific supervision is li... (arXiv: 2612.03366v1)
+  - Category: multi-agent-rl
+
+### DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation
+- [[dexunison-a-benchmark-and-automated-data]] - Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained han... (arXiv: 2612.03165v1)
+  - Category: multi-agent-rl
+
+### STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory
+- [[stem-active-abductive-reasoning-for-long-horizon]] - Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, ... (arXiv: 2612.03803v1)
+  - Category: multi-agent-rl
+
+### MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos
+- [[medinstructbench-vision-audio-language-benchmark-towards-procedural-step]] - Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of ste... (arXiv: 2612.03656v1)
+  - Category: multi-agent-rl
+
+### Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance
+- [[agent-control-as-code-a-declarative]] - Autonomous AI systems often scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets. This normative fragmentation breaks cross-plane ... (arXiv: 2612.03493v1)
+  - Category: multi-agent-rl
+
+### PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation
+- [[philivebench-benchmarking-llms-in-agentic-frameworks]] - Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. Yet existing benchmarks oft... (arXiv: 2612.03735v1)
+  - Category: multi-agent-rl
+
+### RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval
+- [[rlef-reinforcement-learning-from-ecosystem-feedback]] - Industrial recommendation systems increasingly use LLM-generated content as input, but the generators are still trained primarily with language-level objectives that ignore the retrieval outcomes thei... (arXiv: 2612.03359v1)
+  - Category: multi-agent-rl
+
+### ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues
+- [[implicue-a-benchmark-for-implicit-personal]] - LLM-based assistants can infer personal attributes from indirect conversational cues, even when users do not explicitly disclose them. Evaluating this privacy risk requires distinguishing correct pred... (arXiv: 2612.04019v1)
+  - Category: multi-agent-rl
+
+### Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries
+- [[living-off-the-agent-enforcing-mcp-to-kernel-capability-boundaries]] - Autonomous coding agents connected via the Model Context Protocol (MCP) routinely spawn shells, run test suites, edit configuration files, and open network sockets, making normal software engineering ... (arXiv: 2612.03557v1)
+  - Category: multi-agent-rl
+
+### Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment
+- [[merging-rlvr-trained-experts-via-policy-shift-guided-spectral]] - We propose Policy-Shift-Guided Spectral Alignment (PSA), a novel model-merging framework for experts independently post-trained using reinforcement learning with verifiable rewards (RLVR). It consolid... (arXiv: 2612.03299v1)
+  - Category: multi-agent-rl
+
+### DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models
+- [[diffusionpond-scalable-and-online-reinforcement-learning]] - Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step R... (arXiv: 2612.03900v1)
+  - Category: multi-agent-rl
+
+### What Survives the Noise? Latent Diagnostics and Target-Aware Noising
+- [[what-survives-the-noise-latent-diagnostics]] - Learning a variational autoencoder (VAE) for latent diffusion requires balancing faithful reconstruction with representations that are easy to generate. We analyze how latent spatial structure, spectr... (arXiv: 2612.03758v1)
+  - Category: nlp-llm
+
+### AutoCache: Agentic Search for LLM Prefix Cache Compression
+- [[autocache-agentic-search-for-llm-prefix]] - Storing and reusing computed states allows LLM serving systems to avoid redundant prefill computation for shared prefixes, reducing time to first token. As context lengths and the number of reusable p... (arXiv: 2612.03651v1)
+  - Category: multi-agent-rl
+
+### Visa Agentic Commerce Benchmark
+- [[visa-agentic-commerce-benchmark]] - Shopping assistants that search, compare, and buy on a person's behalf are now part of how people shop, and they do not always shop well. They choose a product without asking what the person needs, ov... (arXiv: 2612.03215v1)
+  - Category: multi-agent-rl
+
+### Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation
+- [[federated-llm-personalization-from-fine-tuning-to]] - Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation withou... (arXiv: 2612.03187v1)
+  - Category: multi-agent-rl
+
+### Distilling Language Knowledge Across Generative Processes
+- [[distilling-language-knowledge-across-generative-processes]] - Diffusion language models enable parallel text generation. Prior work has shown that distillation from pretrained autoregressive (AR) models offers a promising route to acquiring strong language capab... (arXiv: 2612.03006v1)
+  - Category: nlp-llm
+
+### Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions
+- [[beyond-the-rollout-group-training-language]] - In reinforcement learning for language agents, the current rollout group can provide too few comparable actions for informative step-level credit assignment. Past rollouts offer additional references,... (arXiv: 2612.03272v1)
+  - Category: multi-agent-rl
+
+### PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries
+- [[pqcimplement-bench-evaluating-llms-on-implementing-nist]] - A large-scale quantum computer would break the public-key cryptography that protects today's communications, and NIST has standardized ML-KEM, ML-DSA, and SLH-DSA (FIPS 203-205) as replacements that c... (arXiv: 2612.03088v1)
+  - Category: quantum
+
+### LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls
+- [[llm-report-pseudo-labeling-for-multi-label-knee]] - Free-text radiology reports offer cheap supervision for imaging models, and LLMs make extraction easy to scale. We retrospectively audit whether stronger or more elaborate report labelers improve imag... (arXiv: 2612.03312v1)
+  - Category: multi-agent-rl
+
+### JeVLM: System 1.5 Made Easy for VLMs
+- [[jevlm-system-15-made-easy-for]] - Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems... (arXiv: 2612.04177v1)
+  - Category: nlp-llm
+
+### Graph-Regularized Cardinality-Constrained Orthogonal Semi-NMF for Clustering via Hard Thresholding and Retraction
+- [[graph-regularized-cardinality-constrained-orthogonal-semi-nmf-for-clustering]] - Matrix factorization (MF) is a powerful tool widely used for feature extraction. In this paper, we propose a novel graph-regularized cardinality-constrained orthogonal semi-nonnegative matrix factoriz... (arXiv: 2612.03995v1)
+  - Category: nlp-llm
+
+### CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction
+- [[casce-modeling-event-controlled-community-evolution-for]] - Predicting information popularity from partial diffusion observations is a fundamental problem in information diffusion analysis. In real-world cascades, popularity emerges from the asynchronous growt... (arXiv: 2612.03879v1)
+  - Category: nlp-llm
+
+### Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation
+- [[exploratory-decoding-navigating-continuous-behavioral-spaces]] - Large Language Models (LLMs) often generate homogeneous outputs for open-ended tasks, limiting their ability to support idea exploration. In this paper, we observe that simply increasing model scale f... (arXiv: 2612.03587v1)
+  - Category: multi-agent-rl
+
+### Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research
+- [[fantastic-ml-discoveries-and-where-to]] - Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet... (arXiv: 2612.03329v1)
+  - Category: multi-agent-rl
+
+### DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution
+- [[doctorgym-beyond-complete-chart-shortcuts---benchmarking-clinical-agents]] - In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchm... (arXiv: 2612.03266v1)
+  - Category: neuroscience
+
+### Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts
+- [[beyond-visual-hallucinations-benchmarking-video-understanding]] - Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks largely rely on videos consistent with real-world knowledge, making it difficult to... (arXiv: 2612.03202v1)
+  - Category: nlp-llm
+
+### Human-centric Content-based Image Retrieval for the Visual Arts
+- [[human-centric-content-based-image-retrieval-for-the]] - Content-based image retrieval (CBIR) offers a promising way to navigate the growing digital collections of art images, where textual metadata is often sparse and rarely describes visual content. Exist... (arXiv: 2612.03723v1)
+  - Category: nlp-llm
+
+### CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents
+- [[careharness-a-biopsychosocial-clinical-reasoning-harness]] - Personal healthcare agents aim to support the same individual across repeated interactions, making the ability to analyze longitudinal health records central to reliable assistance. Although agent har... (arXiv: 2612.03330v1)
+  - Category: multi-agent-rl
+
+### DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale
+- [[dexscale-a-disaggregated-live-editable-framework-for]] - Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation,... (arXiv: 2612.04162v1)
+  - Category: multi-agent-rl
+
+### Behavioral Hijacking of World Models
+- [[behavioral-hijacking-of-world-models]] - Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the... (arXiv: 2612.04135v1)
+  - Category: nlp-llm
+
+### Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning
+- [[multi-task-post-training-of-small-language-models]] - Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurre... (arXiv: 2612.04106v1)
+  - Category: multi-agent-rl
+
+### MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging
+- [[mergepipe-a-budget-aware-data-management-system]] - Large language model (LLM) merging has become a key technique in modern LLM development pipelines, enabling the integration of multiple task- or domain-specific expert models without retraining. Howev... (arXiv: 2612.04074v1)
+  - Category: nlp-llm
+
+### SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
+- [[snapact-efficient-visual-action-memory-for-long-horizon]] - Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain vi... (arXiv: 2612.03522v1)
+  - Category: nlp-llm
+
+### Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts
+- [[code-as-orchestration-self-evolving-multi-agent-collaboration]] - Solving complex tasks with multiple agents requires orchestration that explicitly specifies how agents interact and can be revised in response to execution feedback. Predefined workflows organize agen... (arXiv: 2612.03504v1)
+  - Category: multi-agent-rl
+
+### Not Where You Think: Which Steps Matter to Robot Policies
+- [[not-where-you-think-which-steps]] - A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and wo... (arXiv: 2612.03212v1)
+  - Category: multi-agent-rl
+
+### Intent Makes the Difference: Intention Diffusion for Action Anticipation
+- [[intent-makes-the-difference-intention-diffusion]] - Action anticipation predicts future actions from partially observed videos. Because observations are limited, it requires inferring hidden intentions, leading to two uncertainties: (1) observation-lev... (arXiv: 2612.03041v1)
+  - Category: nlp-llm
+
+### Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits
+- [[hybrid-quantum--classical-proximal-policy-optimization-with]] - Variational quantum algorithms (VQAs) provide a promising route for leveraging noisy intermediate-scale quantum (NISQ) devices and quantum simulators in machine learning. In this work, we propose an e... (arXiv: 2612.02991v1)
+  - Category: neuroscience
+
+### ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?
+- [[reproboundary-how-reliably-can-coding-agents]] - Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resource c... (arXiv: 2612.03381v1)
+  - Category: multi-agent-rl
+
+### Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning
+- [[mixing-expertise-with-confidence-a-mixture]] - The Mixture of Experts (MoE) framework is widely used in continual learning to mitigate catastrophic forgetting. MoEs typically combine a small inter-task shared parameter space with largely independe... (arXiv: 2612.03084v1)
+  - Category: multi-agent-rl
+
+### Reward Optimization Favors Undetected Violations and Motivated Reasoning
+- [[reward-optimization-favors-undetected-violations-and]] - In the Hugging Face incident, an AI model executed an unauthorized cyberattack. Such clearly misaligned behavior may seem surprising that a model trained on human text could be capable enough to execu... (arXiv: 2612.04113v1)
+  - Category: multi-agent-rl
+
+### The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation
+- [[the-montage-risk-probing-emergent-semantic]] - With the widespread dissemination of high-quality AI-generated videos on social media platforms, their potential safety risks have drawn increasing attention. However, the narrative mechanisms through... (arXiv: 2612.03512v1)
+  - Category: nlp-llm
+
+### Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction
+- [[physics-guided-moment-estimation-adaptive-weighting-learning]] - Systems of partial differential equations with industrial processes involving multiple coupled variables in heterogeneous media. However, prevalent physics-informed neural networks (PINNs) often under... (arXiv: 2612.03349v1)
+  - Category: neuroscience
+
+### MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation
+- [[matsim-agents-a-scalable-agentic-ai-framework]] - We present MATSIM-AGENTS, an open-source agentic AI framework for atomistic materials investigation on leadership-class HPC systems. The framework integrates LLM, MLIP, and first-principles simulation... (arXiv: 2612.03341v1)
+  - Category: multi-agent-rl
+
+### Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition
+- [[mid-jepa-learning-representations-and-control-through]] - Visual goal-conditioned control is a fundamental problem in embodied intelligence, bridging visual perception and goal-directed control. Prior work has used planning and goal decomposition to improve ... (arXiv: 2612.03235v1)
+  - Category: nlp-llm
+
 ## 2026-12-02 - High-Utility arXiv Papers (Cron Job)
 
 ### ai-safety-eval (2)
