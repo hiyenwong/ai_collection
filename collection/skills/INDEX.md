@@ -1,3 +1,114 @@
+## 2026-12-04 - High-Utility arXiv Papers (Cron Job)
+
+
+### ai-safety-eval
+
+- **the-impossibility-of-universal-alignment-what-must** - The Impossibility of Universal Alignment: What Must be Sacrificed? (Utility: 0.9)
+- **a-formal-verification-approach-for-mitigating-neural** - A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu (Utility: 0.86)
+
+### finance
+
+- **mean-reverting-neural-controlled-stochastic-differentia** - Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting (Utility: 0.85)
+
+### general-ml
+
+- **the-price-of-a-vocabulary-finite-sample-laws** - The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization (Utility: 0.85)
+- **flow-neural-processes-efficient-probabilistic-inference** - Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows (Utility: 0.85)
+- **class-conditional-coverage-from-label-proportions-pac-c** - Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels (Utility: 0.85)
+
+### healthcare-bio
+
+- **prediction-to-pathway-tracing-explainable-pan-cancer-cl** - Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles (Utility: 0.88)
+
+### multi-agent-rl
+
+- **can-coding-agent-leaderboards-tell-whether-a-harness** - Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench (Utility: 1.0)
+- **code-as-orchestration-self-evolving-multi-agent-collabo** - Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts (Utility: 1.0)
+- **harnesstax-how-much-does-the-harness-matter** - HarnessTax: How Much Does the Harness Matter for Coding Agents? (Utility: 1.0)
+- **tracemetis-towards-agent-comprehensibility** - TraceMetis: Towards Agent Comprehensibility (Utility: 1.0)
+- **drift-monitor-calling-a-smarter-model-only** - Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts (Utility: 1.0)
+- **what-survives-preregistered-testing-in-multi-agent-hand** - What Survives Preregistered Testing in Multi-Agent Handoffs? (Utility: 0.95)
+- **causal-claim-to-trust-graph-calibrating-long-horizon-tr** - Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance (Utility: 0.95)
+- **edgar-experience--and-graph-guided-recovery-for-agentic** - EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning (Utility: 0.95)
+- **a-survey-for-llm-agent-trajectory-analysis** - A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement (Utility: 0.95)
+- **visa-agentic-commerce-benchmark** - Visa Agentic Commerce Benchmark (Utility: 0.9)
+- **agent-workflows-architecture-frameworks-and-optimizatio** - Agent Workflows: Architecture, Frameworks, and Optimization (Utility: 0.9)
+- **esta-mem-compiling-multi-agent-trajectories-into-audita** - ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning (Utility: 0.9)
+- **cheap-date-measuring-the-cost-of-agentic** - Cheap Date? Measuring The Cost of Agentic AI Romance Scam (Utility: 0.9)
+- **epicco-evolving-frontier-solvers-for-combinatorial-opti** - EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents (Utility: 0.88)
+- **search-based-context-engineering-for-ai-agents-optimizi** - Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance (Utility: 0.88)
+- **see-plan-act-aligning-task-progress-and** - See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning (Utility: 0.88)
+- **trace-aligned-diagnostics-for-agentic-ai-pipelines** - Trace-Aligned Diagnostics for Agentic AI Pipelines (Utility: 0.88)
+- **safe-multi-agent-spacecraft-docking-with-control-barrie** - Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning (Utility: 0.87)
+- **fsc-ppo-multi-agent-reinforcement-learning-on-orca-feas** - FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation (Utility: 0.87)
+- **diagnosing-state-validity-in-agent-generated-code** - Diagnosing State Validity in Agent-Generated Code (Utility: 0.86)
+- **terim-curriculum-induced-compositional-specialists-for** - TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning (Utility: 0.85)
+- **contract-enabled-communication-for-safe-multi-agent-rei** - Contract-enabled Communication for Safe Multi-Agent Reinforcement Learning (Utility: 0.85)
+- **a-language-for-composing-multi-agent-protocols** - A Language for Composing Multi-Agent Protocols (Utility: 0.85)
+- **agentic-program-search-for-primordial-black-hole** - Agentic program search for primordial black hole models in single-field inflation (Utility: 0.85)
+- **tuning-the-tuner-the-hyper-hyperparameter-sensitivity-o** - Tuning the Tuner: The Hyper-Hyperparameter Sensitivity of AutoRL (Utility: 0.85)
+
+### neuroscience
+
+- **glance-global-local-alignment-of-neural-and-contextual** - GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval (Utility: 0.9)
+- **mechanistic-theory-of-foraging-on-a-continuous** - Mechanistic Theory of Foraging on a Continuous Resource Landscape (Utility: 0.88)
+- **cyclic-brain-network-gradients-in-epilepsy** - Cyclic Brain Network Gradients in Epilepsy (Utility: 0.87)
+- **diffusion-based-restoration-and-learning-of-motor-corti** - Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding (Utility: 0.87)
+- **eva-reason-learning-adaptive-evidence-acquisition-for-n** - EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning (Utility: 0.87)
+- **illusory-motion-signals-emerge-in-a-connectome-constrai** - Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow (Utility: 0.85)
+- **spectral-parameterization-reveals-a-dissociation-betwee** - Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling (Utility: 0.85)
+
+### nlp-llm
+
+- **agent-control-as-code-a-declarative-specification** - Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance (Utility: 1.0)
+- **self-modification-without-self-improvement-self-applyin** - Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design (Utility: 1.0)
+- **carat-contrast-aware-token-normalized-rollout-allocatio** - CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization (Utility: 0.9)
+- **rlvr-makes-agents-win-more-but-not** - RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably (Utility: 0.9)
+- **thoughtful-prediction-for-data-efficient-pretraining** - Thoughtful Prediction for Data-Efficient Pretraining (Utility: 0.88)
+- **firepfn-fast-in-context-representation-encoding-for-sca** - FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs (Utility: 0.88)
+- **laplacian-flows-for-policy-learning** - Laplacian Flows for Policy Learning (Utility: 0.88)
+- **not-every-token-deserves-softmax** - Not Every Token Deserves Softmax (Utility: 0.88)
+- **hypoc-hypothetical-output-conditioned-prompting-for-ran** - HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification (Utility: 0.86)
+- **how-selection-shapes-diversity-in-llm-ecosystems** - How Selection Shapes Diversity in LLM Ecosystems (Utility: 0.85)
+- **uadt-uplift-aware-decision-transformer-for-budget-const** - UADT: Uplift-Aware Decision Transformer for Budget-Constrained Sequential Marketing Incentive Allocation (Utility: 0.85)
+- **multi-hop-attention-graph-sampling-for-masked-diffusion** - Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs (Utility: 0.85)
+
+### other
+
+- **using-decision-trees-and-neural-networks-to** - Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes (Utility: 0.85)
+
+### physics-math
+
+- **rank-as-a-memory-dial-structure-and** - Rank as a memory dial: structure and limits of low-rank echo state networks (Utility: 0.85)
+- **amortized-mesh-adaptation-on-surfaces-using-graph** - Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion (Utility: 0.85)
+- **a-mixed-integer-optimization-approach-for-finite-2d** - A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems (Utility: 0.85)
+
+### quantum
+
+- **understanding-the-evolution-of-quantum-circuits-via** - Understanding the Evolution of Quantum Circuits via Agentic Systems (Utility: 0.88)
+- **understanding-how-island-connectivity-effects-lineage-i** - Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search (Utility: 0.85)
+- **self-tuning-evolutionary-search-in-quantum-circuits-for** - Self-tuning Evolutionary Search in Quantum Circuits for Classification and Continuous Control (Utility: 0.85)
+
+### signal-control-systems
+
+- **interaction-aware-parking-spot-assignment-for-automated** - Interaction-Aware Parking Spot Assignment for Automated Vehicle Fleets via Direct Policy Search (Utility: 0.85)
+
+### spiking-neuromorphic
+
+- **tiny-spiking-network-for-adaptive-semg-gesture** - Tiny Spiking Network for Adaptive sEMG Gesture Recognition (Utility: 0.9)
+- **spikersi-recursive-self-improvement-for-spiking-neural** - SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design (Utility: 0.9)
+- **spike-sft-selective-parameter-enhancement-and-fusion-fo** - Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks (Utility: 0.86)
+
+### tools-frameworks
+
+- **cancellation-is-not-reclamation-cleanup-ownership-and** - Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation (Utility: 0.9)
+
+### vision-generative
+
+- **beyond-joint-angles-exploring-structured-kinematic-repr** - Beyond Joint Angles: Exploring Structured Kinematic Representations for LLM-Based Motion Understanding (Utility: 0.86)
+- **source-free-cross-domain-continual-learning-via-orthogo** - Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models (Utility: 0.85)
+
+
 ## 2026-10-27 - High-Utility arXiv Papers (Cron Job)
 ## 2026-10-28 - arXiv Paper Skills (Cron Job)
 
