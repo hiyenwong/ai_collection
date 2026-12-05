@@ -1,3 +1,93 @@
+## 2026-12-05 - High-Utility arXiv Papers (Cron Job)
+
+
+### ai-safety-eval
+
+- **same-request-another-script-opposite-verdicts-llm** - Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks (Utility: 0.87)
+- **agentic-ai-over-edge-cloud-networks-task-centric-micros** - Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints (Utility: 0.85)
+- **a-traceable-machine-checkable-raci-matrix-for-the** - A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems (Utility: 0.85)
+- **scaling-neural-network-verification-with-distributed-αβ** - Scaling Neural Network Verification with Distributed $αβ$-CROWN (Utility: 0.85)
+
+### deployment-optimization
+
+- **remove-compensate-fold-or-factorize-benchmarking-ffn** - Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs (Utility: 0.86)
+
+### general-ml
+
+- **explanation-guided-evolution-of-llm-driven-feature-engi** - Explanation-Guided Evolution of LLM-driven Feature Engineering (Utility: 0.88)
+- **scaling-laws-for-end-to-end-levjepa-pretraining-compute** - Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning (Utility: 0.87)
+- **learning-interpretable-schur-forms-of-recurrent-weight** - Learning interpretable Schur forms of recurrent weight matrices (Utility: 0.86)
+- **s2mem-from-sparse-cues-to-decision-relevant-memory** - S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models (Utility: 0.86)
+- **benchmarking-geometric-assumptions-in-active-learning-f** - Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics (Utility: 0.85)
+- **ddmd-v-distilling-uniform-discrete-diffusion-models-int** - DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator (Utility: 0.85)
+
+### healthcare-bio
+
+- **can-registry-revision-histories-improve-point-in-time-f** - Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression? (Utility: 0.85)
+- **medlean-a-modest-step-toward-reviving-formal** - MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs (Utility: 0.85)
+
+### multi-agent-rl
+
+- **waiting-for-gödel-do-self-improving-agents-improve** - Waiting for Gödel: Do Self-Improving Agents Improve at Improving? (Utility: 0.9)
+- **stagegate-rsi-stage-decoupled-attribution-and-statistic** - StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery (Utility: 0.88)
+- **beyond-competence-on-the-delegability-of-expert** - Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research (Utility: 0.87)
+- **when-context-changes-the-reading-causal-audits** - When Context Changes the Reading: Causal Audits of Document Transcription (Utility: 0.86)
+- **nltoinsight-a-multi-agent-framework-for-large-scale** - NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration (Utility: 0.86)
+- **cadagentbench-benchmarking-llm-agents-on-end-to-end-mec** - CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows (Utility: 0.86)
+- **fireant-efficient-on-device-agentic-phone-control** - FireAnt: Efficient on-device agentic phone control (Utility: 0.86)
+- **vibes-learning-budgeted-multimodal-evidence-selection-f** - ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning (Utility: 0.85)
+- **matcha-bridging-the-gap-between-sample-and** - MATCHA: Bridging the Gap between Sample and Wall-Clock Efficiency in Model-Based Multi-Agent Reinforcement Learning (Utility: 0.85)
+- **capable-agents-sticky-tools-tool-diffusion-experiments** - Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program (Utility: 0.85)
+- **agentic-aerospace-engineering-design-case-study-using** - Agentic Aerospace Engineering Design Case Study Using GenAI Workbench (Utility: 0.85)
+
+### neuroscience
+
+- **multimodal-scaling-laws-for-task-data-optimized-models** - Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex (Utility: 0.88)
+- **dissociating-word-retrieval-from-semantic-control-in** - Dissociating word retrieval from semantic control in lesioned language models (Utility: 0.88)
+- **neural-strategy-of-cognitive-map-representation-informs** - Neural strategy of cognitive map representation informs position encoding in visual transformer (Utility: 0.85)
+- **absent-from-the-brain-or-absent-from** - Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity (Utility: 0.85)
+- **a-unified-algebraic-and-geometric-framework-for** - A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks (Utility: 0.85)
+
+### nlp-llm
+
+- **second-opinions-or-echoes-measuring-shared-errors** - Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages (Utility: 0.88)
+- **the-llm-proposes-the-benchmark-disposes-centre** - The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design (Utility: 0.87)
+- **language-model-circuits-use-fewer-neurons-at** - Language Model Circuits Use Fewer Neurons at Higher Learning Rates (Utility: 0.86)
+
+### physics-math
+
+- **automatic-generation-of-multi-objective-optimization-be** - Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models (Utility: 0.85)
+- **cost-aware-stopping-and-benchmarking-for-evolutionary-o** - Cost-aware Stopping and Benchmarking for Evolutionary Optimization (Utility: 0.85)
+- **differentiable-3d-quantum-transport-beyond-potentials** - Differentiable 3D Quantum Transport Beyond Potentials (Utility: 0.85)
+
+### quantum
+
+- **how-to-recall-using-stochastic-quantum-spiking** - How to Recall Using Stochastic Quantum Spiking Neural Networks (Utility: 0.85)
+
+### security-privacy
+
+- **sok-trust-boundaries-between-agent-commerce-protocols** - SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (Utility: 0.88)
+- **when-the-price-matches-but-the-order** - When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval (Utility: 0.87)
+
+### spiking-neuromorphic
+
+- **local-credit-assignment-through-short-term-synaptic-sta** - Local credit assignment through short-term synaptic states in spiking networks (Utility: 0.88)
+- **spiketoken-learning-subword-vocabularies-and-tokenizing** - SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks (Utility: 0.87)
+- **snn-stem-towards-high-performance-aerial-object-detecti** - SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks (Utility: 0.85)
+
+### tools-frameworks
+
+- **dream-folding-bench-can-coding-agents-fold-proteins-on** - Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own? (Utility: 0.85)
+- **style-or-signature-emoji-fingerprints-of-ai** - Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests (Utility: 0.85)
+
+### vision-generative
+
+- **chance-constrained-flow-optimization** - Chance-Constrained Flow Optimization (Utility: 0.86)
+- **tracing-perceptual-transfer-in-vision-language-models-v** - Tracing Perceptual Transfer in Vision-Language Models via Model Merging (Utility: 0.86)
+- **illusion-image-index-an-index-of-47000-visual-illusion** - Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater (Utility: 0.85)
+- **diffusion-adaptation-under-distribution-shifts-via-dist** - Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization (Utility: 0.85)
+
+
 ## 2026-12-04 - High-Utility arXiv Papers (Cron Job)
 
 

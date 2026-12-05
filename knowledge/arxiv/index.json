@@ -18978,5 +18978,662 @@
   "published": "2026-12-04",
   "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/class-conditional-coverage-from-label-proportions-pac-c",
   "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.06167",
+  "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06167",
+  "utility": 0.9,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/waiting-for-gödel-do-self-improving-agents-improve",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2611.36740",
+  "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.36740",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG",
+   "q-bio.NC"
+  ],
+  "published": "2026-11-27",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/multimodal-scaling-laws-for-task-data-optimized-models",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2611.41080",
+  "title": "Local credit assignment through short-term synaptic states in spiking networks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.41080",
+  "utility": 0.88,
+  "categories": [
+   "q-bio.NC",
+   "cs.NE"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/spiking-neuromorphic/local-credit-assignment-through-short-term-synaptic-sta",
+  "skill_category": "spiking-neuromorphic"
+ },
+ {
+  "id": "2611.41572",
+  "title": "Explanation-Guided Evolution of LLM-driven Feature Engineering",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.41572",
+  "utility": 0.88,
+  "categories": [
+   "cs.NE",
+   "cs.LG"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/explanation-guided-evolution-of-llm-driven-feature-engi",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.02466",
+  "title": "Dissociating word retrieval from semantic control in lesioned language models",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.02466",
+  "utility": 0.88,
+  "categories": [
+   "cs.CL",
+   "cs.LG",
+   "cs.NE"
+  ],
+  "published": "2026-11-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/dissociating-word-retrieval-from-semantic-control-in",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2612.03456",
+  "title": "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.03456",
+  "utility": 0.88,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.MA"
+  ],
+  "published": "2026-12-02",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/sok-trust-boundaries-between-agent-commerce-protocols",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05742",
+  "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05742",
+  "utility": 0.88,
+  "categories": [
+   "cs.CL",
+   "cs.MA"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/second-opinions-or-echoes-measuring-shared-errors",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.06134",
+  "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06134",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/stagegate-rsi-stage-decoupled-attribution-and-statistic",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2611.35819",
+  "title": "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.35819",
+  "utility": 0.87,
+  "categories": [
+   "cs.NE",
+   "cs.AI"
+  ],
+  "published": "2026-11-26",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/the-llm-proposes-the-benchmark-disposes-centre",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2611.39140",
+  "title": "SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.39140",
+  "utility": 0.87,
+  "categories": [
+   "cs.NE"
+  ],
+  "published": "2026-11-28",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/spiking-neuromorphic/spiketoken-learning-subword-vocabularies-and-tokenizing",
+  "skill_category": "spiking-neuromorphic"
+ },
+ {
+  "id": "2612.05226",
+  "title": "When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05226",
+  "utility": 0.87,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.MA"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/when-the-price-matches-but-the-order",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05529",
+  "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05529",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/beyond-competence-on-the-delegability-of-expert",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05682",
+  "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05682",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/same-request-another-script-opposite-verdicts-llm",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.06223",
+  "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06223",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CV",
+   "stat.ML"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/scaling-laws-for-end-to-end-levjepa-pretraining-compute",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.00531",
+  "title": "When Context Changes the Reading: Causal Audits of Document Transcription",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.00531",
+  "utility": 0.86,
+  "categories": [
+   "cs.MA"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-context-changes-the-reading-causal-audits",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.02840",
+  "title": "Learning interpretable Schur forms of recurrent weight matrices",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.02840",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "q-bio.NC"
+  ],
+  "published": "2026-12-01",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/learning-interpretable-schur-forms-of-recurrent-weight",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.04801",
+  "title": "NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.04801",
+  "utility": 0.86,
+  "categories": [
+   "cs.MA"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/nltoinsight-a-multi-agent-framework-for-large-scale",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05505",
+  "title": "Language Model Circuits Use Fewer Neurons at Higher Learning Rates",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05505",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/language-model-circuits-use-fewer-neurons-at",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05711",
+  "title": "Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05711",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/remove-compensate-fold-or-factorize-benchmarking-ffn",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.05770",
+  "title": "Chance-Constrained Flow Optimization",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05770",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "math.OC"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/chance-constrained-flow-optimization",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.05958",
+  "title": "Tracing Perceptual Transfer in Vision-Language Models via Model Merging",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05958",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/tracing-perceptual-transfer-in-vision-language-models-v",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.06015",
+  "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06015",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/cadagentbench-benchmarking-llm-agents-on-end-to-end-mec",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.06133",
+  "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06133",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/s2mem-from-sparse-cues-to-decision-relevant-memory",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.06285",
+  "title": "FireAnt: Efficient on-device agentic phone control",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06285",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/fireant-efficient-on-device-agentic-phone-control",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2611.35686",
+  "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.35686",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "q-bio.NC"
+  ],
+  "published": "2026-11-26",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/neural-strategy-of-cognitive-map-representation-informs",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2611.39967",
+  "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.39967",
+  "utility": 0.85,
+  "categories": [
+   "cs.MA",
+   "cs.AI",
+   "cs.CV"
+  ],
+  "published": "2026-11-29",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/vibes-learning-budgeted-multimodal-evidence-selection-f",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2611.40116",
+  "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.40116",
+  "utility": 0.85,
+  "categories": [
+   "q-bio.NC",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-11-29",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/absent-from-the-brain-or-absent-from",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2611.40255",
+  "title": "MATCHA: Bridging the Gap between Sample and Wall-Clock Efficiency in Model-Based Multi-Agent Reinforcement Learning",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.40255",
+  "utility": 0.85,
+  "categories": [
+   "cs.MA",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/matcha-bridging-the-gap-between-sample-and",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2611.40474",
+  "title": "Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.40474",
+  "utility": 0.85,
+  "categories": [
+   "cs.NE"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/automatic-generation-of-multi-objective-optimization-be",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2611.41063",
+  "title": "Benchmarking Geometric Assumptions in Active Learning for Non-Normal Neural Dynamics",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.41063",
+  "utility": 0.85,
+  "categories": [
+   "q-bio.NC"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/benchmarking-geometric-assumptions-in-active-learning-f",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2611.41219",
+  "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.41219",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.NE"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/spiking-neuromorphic/snn-stem-towards-high-performance-aerial-object-detecti",
+  "skill_category": "spiking-neuromorphic"
+ },
+ {
+  "id": "2611.41849",
+  "title": "Cost-aware Stopping and Benchmarking for Evolutionary Optimization",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2611.41849",
+  "utility": 0.85,
+  "categories": [
+   "cs.NE"
+  ],
+  "published": "2026-11-30",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/cost-aware-stopping-and-benchmarking-for-evolutionary-o",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.02535",
+  "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.02535",
+  "utility": 0.85,
+  "categories": [
+   "quant-ph",
+   "cs.NE"
+  ],
+  "published": "2026-12-01",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/quantum/how-to-recall-using-stochastic-quantum-spiking",
+  "skill_category": "quantum"
+ },
+ {
+  "id": "2612.02884",
+  "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.02884",
+  "utility": 0.85,
+  "categories": [
+   "cs.CY",
+   "cs.MA"
+  ],
+  "published": "2026-12-01",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/capable-agents-sticky-tools-tool-diffusion-experiments",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.02924",
+  "title": "Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.02924",
+  "utility": 0.85,
+  "categories": [
+   "q-bio.NC",
+   "cs.CV"
+  ],
+  "published": "2026-12-02",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/illusion-image-index-an-index-of-47000-visual-illusion",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.04639",
+  "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.04639",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CE",
+   "cs.MA"
+  ],
+  "published": "2026-12-02",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/agentic-aerospace-engineering-design-case-study-using",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05675",
+  "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05675",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/tools-frameworks/dream-folding-bench-can-coding-agents-fold-proteins-on",
+  "skill_category": "tools-frameworks"
+ },
+ {
+  "id": "2612.05769",
+  "title": "Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05769",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "eess.SP"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/agentic-ai-over-edge-cloud-networks-task-centric-micros",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05774",
+  "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.05774",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CR"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/a-traceable-machine-checkable-raci-matrix-for-the",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.06059",
+  "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06059",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/diffusion-adaptation-under-distribution-shifts-via-dist",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.06067",
+  "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06067",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.DC"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/scaling-neural-network-verification-with-distributed-αβ",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.06081",
+  "title": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06081",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/can-registry-revision-histories-improve-point-in-time-f",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.06084",
+  "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06084",
+  "utility": 0.85,
+  "categories": [
+   "math.DS",
+   "math.OC",
+   "math.RA",
+   "math.SP",
+   "q-bio.NC"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/a-unified-algebraic-and-geometric-framework-for",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2612.06157",
+  "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06157",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/medlean-a-modest-step-toward-reviving-formal",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.06172",
+  "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06172",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/tools-frameworks/style-or-signature-emoji-fingerprints-of-ai",
+  "skill_category": "tools-frameworks"
+ },
+ {
+  "id": "2612.06186",
+  "title": "Differentiable 3D Quantum Transport Beyond Potentials",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06186",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "math.NA"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/differentiable-3d-quantum-transport-beyond-potentials",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.06298",
+  "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+  "authors": "",
+  "url": "https://arxiv.org/abs/2612.06298",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/ddmd-v-distilling-uniform-discrete-diffusion-models-int",
+  "skill_category": "general-ml"
  }
 ]
