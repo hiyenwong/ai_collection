@@ -1,3 +1,161 @@
+## 2026-12-06 - High-Utility arXiv Papers (Cron Job)
+
+
+### ai-reasoning
+
+- **evoreasoner-geometry-guided-expert-specialization-for-r** - EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning (Utility: 0.85)
+- **turing-equivalence-and-characterizing-p-with-chain** - Turing Equivalence and Characterizing P with Chain of Continuous Thought Softmax Transformers (Utility: 0.85)
+
+### ai-safety-eval
+
+- **tmin-efficiently-post-training-terminal-agents-enables** - TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute (Utility: 0.87)
+- **tracewitness-evidence-grounded-evaluation-of-chain-of-t** - TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions (Utility: 0.87)
+- **can-llm-agents-program-model-safety-exploring** - Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space (Utility: 0.87)
+- **take-it-with-a-grain-of-salt** - Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs (Utility: 0.87)
+- **does-inference-time-reasoning-really-improve-video-unde** - Does Inference-Time Reasoning Really Improve Video Understanding? (Utility: 0.86)
+- **how-to-create-a-benchmark-benchmark-best** - How to Create a Benchmark: Benchmark Best Practices in the Agentic Era (Utility: 0.86)
+- **rubricrobustness-evaluating-the-sensitivity-of-rubrics** - RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations (Utility: 0.86)
+- **continual-concept-erasure-and-restoration-of-diffusion** - Continual Concept Erasure and Restoration of Diffusion Models (Utility: 0.86)
+- **tracepiler-reasoning-traces-as-programs-a-language** - Tracepiler: Reasoning Traces as Programs: A Language and Checked Verdicts for Natural-Language Reasoning (Utility: 0.86)
+- **did-it-actually-happen-benchmarking-hallucinations-in** - Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding (Utility: 0.85)
+- **beyond-artifact-fidelity-measuring-epistemic-drift-in** - Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics (Utility: 0.85)
+- **copanion-towards-a-trustworthy-autonomous-research-agen** - Copanion: Towards a Trustworthy Autonomous Research Agent (Utility: 0.85)
+- **beyond-refusal-auditing-internal-representations-after** - Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi (Utility: 0.85)
+- **romanized-hindi-reveals-a-model-dependent-safety-asymme** - Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models (Utility: 0.85)
+- **deviant-machines-20-mertons-adaptations-from-conformity** - Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents (Utility: 0.85)
+
+### deployment-optimization
+
+- **weights2fix-training-free-maintenance-of-infrastructure** - Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights (Utility: 0.86)
+- **rsinfer-re-architecting-llm-serving-engines-for-fast** - RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement (Utility: 0.86)
+- **chalice-hardware-legal-code-and-scale-optimization-for** - CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization (Utility: 0.85)
+- **a-survey-of-large-language-model-quantization** - A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier (Utility: 0.85)
+- **xinfer-elastic-parallelism-and-load-balancing-for** - xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference (Utility: 0.85)
+- **ptmo-enable-neural-network-for-elastic-matryoshka** - PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost (Utility: 0.85)
+
+### finance
+
+- **do-large-language-models-chase-trends-evidence** - Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100 (Utility: 0.85)
+- **symbolic-knowledge-distillation-for-auditable-credit-sc** - Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank (Utility: 0.85)
+
+### general-ml
+
+- **ewc-ia3-adapter-geometry-determines-forgetting-in-conti** - EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning (Utility: 0.88)
+- **multivariate-time-series-causal-foundation-model-with** - Multivariate Time Series Causal Foundation Model with In-Context Learning (Utility: 0.86)
+- **suga-surgical-gradient-alignment-for-multi-task-robot** - SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning (Utility: 0.86)
+- **conserving-relevance-in-explaining-transformers-with-la** - Conserving Relevance in Explaining Transformers with Layer-Wise Relevance Propagation (Utility: 0.85)
+- **reconstruction-based-sobolev-supervision-for-time-serie** - Reconstruction-Based Sobolev Supervision for Time Series Forecasting (Utility: 0.85)
+- **placement-matters-retention-aware-frequency-support-win** - Placement Matters: Retention-Aware Frequency-Support Windows for Fourier-Domain Parameter-Efficient Fine-Tuning (Utility: 0.85)
+- **dll-deep-latent-learning-via-layer-wise-latent** - DLL: Deep Latent Learning via Layer-Wise Latent Supervision (Utility: 0.85)
+
+### healthcare-bio
+
+- **grove-rethinking-evaluation-of-function-conditioned-pro** - GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap? (Utility: 0.86)
+- **a-generalist-world-model-of-human-anatomy** - A Generalist World Model of Human Anatomy from Sparse Medical Observations (Utility: 0.85)
+- **trace-continual-learning-for-pretrained-ecg-foundation** - TRACE: Continual Learning for Pretrained ECG Foundation Models (Utility: 0.85)
+- **normative-anatomical-modelling-for-fair-glaucoma-diagno** - Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models (Utility: 0.85)
+
+### math-statistics
+
+- **low-frequencies-are-the-key-spectral-graphon** - Low Frequencies Are the Key: Spectral Graphon Estimation (Utility: 0.85)
+
+### memory
+
+- **mem-infty-test-time-evolving-memory-embedding-models** - Mem-$\infty$: Test-time Evolving Memory Embedding Models (Utility: 0.88)
+- **gapmem-boundary-first-graph-constrained-preference-memo** - GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents (Utility: 0.86)
+- **longmemos-zero-llm-write-deterministic-long-term-memory** - LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents (Utility: 0.85)
+- **diversity-is-measured-not-assumed-generating-memory** - Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories (Utility: 0.85)
+
+### multi-agent-rl
+
+- **predict-the-product-not-the-observation-product-level** - Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (Utility: 0.9)
+- **the-economics-of-llm-driven-program-search-what** - The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve (Utility: 0.88)
+- **when-action-history-overrides-vision-understanding-and** - When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents (Utility: 0.88)
+- **veilgrpo-observation-masked-grpo-for-robust-multi-turn** - VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents (Utility: 0.87)
+- **the-post-learning-era-has-arrived-design-of** - The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale (Utility: 0.87)
+- **when-small-tool-using-agents-flag-a-corrupted** - When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools (Utility: 0.86)
+- **agent-memory-scaling-laws-for-verified-trainium** - Agent Memory Scaling Laws for Verified Trainium Kernel Generation (Utility: 0.86)
+- **are-they-really-multi-agent-architectures-claims-and** - Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems (Utility: 0.86)
+- **llmdp-u-compiling-llm-reasoning-into-persistent-time-se** - LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors (Utility: 0.86)
+- **handoffselect-external-skill-retrieval-and-world-model** - HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation (Utility: 0.86)
+- **shark-a-sequential-head-for-agentic-roadmaps** - SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits (Utility: 0.86)
+- **pass-critic-a-phase-semantic-critic-with-online-to-offl** - Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies (Utility: 0.86)
+- **what-does-my-plan-change-learning-plan-conditioned** - What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions (Utility: 0.86)
+- **introspective-features-for-failure-prediction-in-vision** - Introspective Features for Failure Prediction in Vision-Language-Action Models (Utility: 0.86)
+- **pingparty-real-time-coordination-of-embodied-agent-team** - PingParty: Real-Time Coordination of Embodied Agent Teams (Utility: 0.85)
+- **foveafocus-foveated-width-and-depth-visual-test-time-sc** - FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding (Utility: 0.85)
+- **from-visual-questions-to-execution-learning-embodied** - From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training (Utility: 0.85)
+- **gamestation-benchmarking-multimodal-agents-on-long-hori** - GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games (Utility: 0.85)
+- **kacobench-kernel-algorithm-co-optimization-for-neural-n** - KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference (Utility: 0.85)
+- **evidence-grounded-trajectory-diagnosis-for-robot-harnes** - Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement (Utility: 0.85)
+- **levels-of-embodied-intelligence-a-vision-and** - Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots (Utility: 0.85)
+- **language-to-co-design-l2d-towards-self-evolving** - Language to Co-Design (L2D): Towards Self Evolving Robots (Utility: 0.85)
+
+### neuroscience
+
+- **darijaeeg-an-eeg-corpus-of-imagined-and** - DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark (Utility: 0.86)
+
+### nlp-llm
+
+- **semantic-irreversibility-how-language-models-learn-the** - Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning (Utility: 0.88)
+- **counterexample-aware-influence-routing-for-budgeted-llm** - Counterexample-Aware Influence Routing for Budgeted LLM Reasoning (Utility: 0.87)
+- **when-does-fine-tuning-overtake-prompting-an-accuracy** - When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks (Utility: 0.86)
+- **emergent-symbols-or-reasoning-shortcuts** - Emergent Symbols or Reasoning Shortcuts? (Utility: 0.86)
+- **a-token-rendering-perspective-on-large-language** - A Token Rendering Perspective on Large Language Model Unlearning (Utility: 0.85)
+- **sled-lora-streaming-lora-expert-discovery-for-metadata** - SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models (Utility: 0.85)
+- **solving-one-problem-with-another-linear-cost-diffusion** - Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling (Utility: 0.85)
+
+### physics-math
+
+- **strong-at-mathematics-unreliable-at-judgment-an** - Strong at Mathematics, Unreliable at Judgment: An Experimental Study of AI in Optimization Research (Utility: 0.86)
+- **speedforce-hardware-aligned-message-passing-for-neural** - SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials (Utility: 0.85)
+- **born-fttquantum-inspired-density-estimation-via-neural** - Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains (Utility: 0.85)
+- **tensor-train-importance-sampling-for-unbiased-estimatio** - Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks (Utility: 0.85)
+
+### quantum
+
+- **shots-are-not-enough-mask-coverage-and** - Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks (Utility: 0.85)
+- **quantum-best-arm-identification-with-limited-round** - Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms (Utility: 0.85)
+- **curriculum-learning-based-agent-for-approximate-quantum** - Curriculum Learning-Based Agent for Approximate Quantum State Preparation (Utility: 0.85)
+- **low-entanglement-tensor-network-reservoir-computing-wit** - Low-entanglement tensor-network reservoir computing with memory provided by width (Utility: 0.85)
+
+### reinforcement-learning
+
+- **online-planning-for-continuous-robust-pomdps-with** - Online Planning for Continuous Robust POMDPs with Formal Guarantees (Utility: 0.86)
+- **similarity-is-not-recurrence-self-normalized-occupancy** - Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation (Utility: 0.86)
+- **gear-bridging-the-planner-actor-gap-via-gradient-aligne** - GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction (Utility: 0.85)
+
+### security-privacy
+
+- **dp-bits-bounding-the-influence-of-untrusted-data** - DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance (Utility: 0.87)
+- **overreach-permitted-mcp-tool-calls-that-reach** - OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant (Utility: 0.86)
+- **veilprbench-can-code-review-agents-catch-vulnerabilitie** - VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues? (Utility: 0.86)
+- **generation-of-cryptography-algorithms-using-ai-agents** - Generation of Cryptography Algorithms Using AI Agents (Utility: 0.86)
+- **steelyourheart-catching-llms-taking-shortcuts-in-vulner** - SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection (Utility: 0.86)
+- **pvp-intent-conditioned-anomaly-detection-against-tool-p** - PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI (Utility: 0.86)
+- **safe-ir-evidence-constrained-authorization-for-agentic** - SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery (Utility: 0.86)
+- **signals-not-verdicts-stateful-runtime-protection-for** - Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents (Utility: 0.86)
+- **system-prompt-extraction-against-vision-language-models** - System Prompt Extraction against Vision-Language Models (Utility: 0.85)
+- **exab-opt-reducing-exact-payload-exposure-in-llm-based-o** - ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction (Utility: 0.85)
+
+### systems-engineering
+
+- **feasible-by-construction-wrong-by-interpretation-a** - Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters (Utility: 0.85)
+
+### tools-frameworks
+
+- **where-did-this-come-from-and-why** - Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens (Utility: 0.86)
+
+### vision-generative
+
+- **one-memory-three-interfaces-aligned-latent-codes** - One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit (Utility: 0.86)
+- **abot-world-05-reliable-physical-intelligence-via-scalin** - ABot-World-0.5: Reliable Physical Intelligence via Scaling (Utility: 0.86)
+- **learning-memory-update-policies-for-streaming-video** - Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning (Utility: 0.85)
+- **cole-coordinated-learning-and-evolution-of-acceleration** - CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion (Utility: 0.85)
+- **belay-that-token-free-spatial-priors-for** - Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification (Utility: 0.85)
+- **training-expressive-video-diffusion-world-models-from** - Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours (Utility: 0.85)
+
+
 ## 2026-12-05 - High-Utility arXiv Papers (Cron Job)
 
 

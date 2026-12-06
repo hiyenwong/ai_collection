@@ -19635,5 +19635,1410 @@
   "published": "2026-12-03",
   "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/ddmd-v-distilling-uniform-discrete-diffusion-models-int",
   "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.04946",
+  "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+  "authors": "Qingyao Li, Xinyi Dai, Di Yin, Xing Sun...",
+  "url": "https://arxiv.org/abs/2612.04946",
+  "utility": 0.9,
+  "categories": [
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/predict-the-product-not-the-observation-product-level",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.04849",
+  "title": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
+  "authors": "Xiaoyan Li, Lanpei Li, Massimo Coppola, Vincenzo Lomonaco...",
+  "url": "https://arxiv.org/abs/2612.04849",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CV"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/ewc-ia3-adapter-geometry-determines-forgetting-in-conti",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.04951",
+  "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+  "authors": " Tuyen,  Tran, Raffay Hamid",
+  "url": "https://arxiv.org/abs/2612.04951",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/the-economics-of-llm-driven-program-search-what",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05007",
+  "title": "Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning",
+  "authors": "Junang Li, Weishun Zhong",
+  "url": "https://arxiv.org/abs/2612.05007",
+  "utility": 0.88,
+  "categories": [
+   "cs.CL",
+   "cond-mat.stat-mech",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/semantic-irreversibility-how-language-models-learn-the",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05129",
+  "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+  "authors": "Guibin Zhang, Chuanrui Hu, Yafeng Deng, Shuicheng Yan",
+  "url": "https://arxiv.org/abs/2612.05129",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/memory/mem-infty-test-time-evolving-memory-embedding-models",
+  "skill_category": "memory"
+ },
+ {
+  "id": "2612.05412",
+  "title": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents",
+  "authors": "Zhecheng Hu, Yuanyi Xu, Siyu Li, Zhixu Li...",
+  "url": "https://arxiv.org/abs/2612.05412",
+  "utility": 0.88,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-action-history-overrides-vision-understanding-and",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.04874",
+  "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+  "authors": "Zaid Khan, Joykirat Singh, Runchu Tian, Justin Chih-Yao Chen...",
+  "url": "https://arxiv.org/abs/2612.04874",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/tmin-efficiently-post-training-terminal-agents-enables",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05074",
+  "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+  "authors": "Qi Wang, Han Zheng, Chengcheng Wan, YuYang Zhao",
+  "url": "https://arxiv.org/abs/2612.05074",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/tracewitness-evidence-grounded-evaluation-of-chain-of-t",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05356",
+  "title": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
+  "authors": "Yi Zhang, Qiang Song, Cheying Li, Rui Xu...",
+  "url": "https://arxiv.org/abs/2612.05356",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/counterexample-aware-influence-routing-for-budgeted-llm",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05484",
+  "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+  "authors": "Junchi Chen, Changtao Miao, Zhenchao Jin, Yuxiao Xiang...",
+  "url": "https://arxiv.org/abs/2612.05484",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/can-llm-agents-program-model-safety-exploring",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05497",
+  "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+  "authors": "Jianwei Sun, Jiaxuan Xie, Shichen Yang, Wenhui Luo...",
+  "url": "https://arxiv.org/abs/2612.05497",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/veilgrpo-observation-masked-grpo-for-robust-multi-turn",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05556",
+  "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+  "authors": "Nils Lukas, Tameem Bakr",
+  "url": "https://arxiv.org/abs/2612.05556",
+  "utility": 0.87,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/dp-bits-bounding-the-influence-of-untrusted-data",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05644",
+  "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+  "authors": "Diego Marcondes, Ulisses Braga-Neto",
+  "url": "https://arxiv.org/abs/2612.05644",
+  "utility": 0.87,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/the-post-learning-era-has-arrived-design-of",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.06243",
+  "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+  "authors": "Mohit Singh Chauhan, Dylan Bouchard",
+  "url": "https://arxiv.org/abs/2612.06243",
+  "utility": 0.87,
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/take-it-with-a-grain-of-salt",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.04826",
+  "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+  "authors": "Nguyen Tran Thanh Lam",
+  "url": "https://arxiv.org/abs/2612.04826",
+  "utility": 0.86,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/overreach-permitted-mcp-tool-calls-that-reach",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.04859",
+  "title": "Does Inference-Time Reasoning Really Improve Video Understanding?",
+  "authors": "Zhuohao Yu, Yu Zhou, Zhecan Wang, Rui Sun...",
+  "url": "https://arxiv.org/abs/2612.04859",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/does-inference-time-reasoning-really-improve-video-unde",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.04866",
+  "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+  "authors": "Yuze Gao, Yu Yuan",
+  "url": "https://arxiv.org/abs/2612.04866",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/when-small-tool-using-agents-flag-a-corrupted",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.04978",
+  "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+  "authors": "Simran Kaur, Evan Becker, Benjamin Bowman, Aditya Golatkar...",
+  "url": "https://arxiv.org/abs/2612.04978",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "stat.ML"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/agent-memory-scaling-laws-for-verified-trainium",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05071",
+  "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+  "authors": "Meriem Mastouri, Emna Ksontini, Amine Barrak",
+  "url": "https://arxiv.org/abs/2612.05071",
+  "utility": 0.86,
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/are-they-really-multi-agent-architectures-claims-and",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05075",
+  "title": "Strong at Mathematics, Unreliable at Judgment: An Experimental Study of AI in Optimization Research",
+  "authors": "Xiaotian Jiang, Dawei Li, Jiaxiang Li, Chang He...",
+  "url": "https://arxiv.org/abs/2612.05075",
+  "utility": 0.86,
+  "categories": [
+   "math.OC",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/strong-at-mathematics-unreliable-at-judgment-an",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.05082",
+  "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+  "authors": "Ziqi Zhu, Guanghui Wang, Zhihao Lin, Hao Huang...",
+  "url": "https://arxiv.org/abs/2612.05082",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "stat.ML"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/llmdp-u-compiling-llm-reasoning-into-persistent-time-se",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05107",
+  "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
+  "authors": "Haoyuan Hu",
+  "url": "https://arxiv.org/abs/2612.05107",
+  "utility": 0.86,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/handoffselect-external-skill-retrieval-and-world-model",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05127",
+  "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+  "authors": "Josip Vrdoljak, Manuj Garg, Akash Singh, Jalaj Garg...",
+  "url": "https://arxiv.org/abs/2612.05127",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/how-to-create-a-benchmark-benchmark-best",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05134",
+  "title": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+  "authors": "Leandro Yu Jin Liang, Bin Feng, Zi-Ang Ma, Jingyu Liu...",
+  "url": "https://arxiv.org/abs/2612.05134",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/grove-rethinking-evaluation-of-function-conditioned-pro",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.05159",
+  "title": "Multivariate Time Series Causal Foundation Model with In-Context Learning",
+  "authors": "Mehmet Yigit Balik, Pekka Marttinen, Harri Lähdesmäki",
+  "url": "https://arxiv.org/abs/2612.05159",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/multivariate-time-series-causal-foundation-model-with",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.05173",
+  "title": "Online Planning for Continuous Robust POMDPs with Formal Guarantees",
+  "authors": "Elad Caduri Kalif, Vadim Indelman",
+  "url": "https://arxiv.org/abs/2612.05173",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/reinforcement-learning/online-planning-for-continuous-robust-pomdps-with",
+  "skill_category": "reinforcement-learning"
+ },
+ {
+  "id": "2612.05184",
+  "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+  "authors": "Manasi Sharma, Brad Kenstler, Bing Liu",
+  "url": "https://arxiv.org/abs/2612.05184",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/rubricrobustness-evaluating-the-sensitivity-of-rubrics",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05201",
+  "title": "Similarity Is Not Recurrence: Self-Normalized Occupancy Routing for Continual Offline Navigation",
+  "authors": "Chaofan Pan, Jiafen Liu, Xiangyu Jiang, Zhiyong Li...",
+  "url": "https://arxiv.org/abs/2612.05201",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/reinforcement-learning/similarity-is-not-recurrence-self-normalized-occupancy",
+  "skill_category": "reinforcement-learning"
+ },
+ {
+  "id": "2612.05225",
+  "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+  "authors": "Shuquan Man, Huiping Zhuang",
+  "url": "https://arxiv.org/abs/2612.05225",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/shark-a-sequential-head-for-agentic-roadmaps",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05231",
+  "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+  "authors": "Urs Spiegelhalter, Jörg K. H. Franke, Frank Hutter",
+  "url": "https://arxiv.org/abs/2612.05231",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/when-does-fine-tuning-overtake-prompting-an-accuracy",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05271",
+  "title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?",
+  "authors": "Xinhao Song, Xiaofei Yin, Yuxuan Xiao, Ji He...",
+  "url": "https://arxiv.org/abs/2612.05271",
+  "utility": 0.86,
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/veilprbench-can-code-review-agents-catch-vulnerabilitie",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05275",
+  "title": "Continual Concept Erasure and Restoration of Diffusion Models",
+  "authors": "Shrikrishna Lolla, Vemuluri Karthikeya, Korada Sri Vardhana, Soma Biswas",
+  "url": "https://arxiv.org/abs/2612.05275",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/continual-concept-erasure-and-restoration-of-diffusion",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05317",
+  "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+  "authors": "Jianheng Hu, Yunpeng Zhang, Dongfang Xu, Dalong Du...",
+  "url": "https://arxiv.org/abs/2612.05317",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/pass-critic-a-phase-semantic-critic-with-online-to-offl",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05422",
+  "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+  "authors": "Tao Yu, Deliang Wen, Ke Sun, Yu Wang",
+  "url": "https://arxiv.org/abs/2612.05422",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/memory/gapmem-boundary-first-graph-constrained-preference-memo",
+  "skill_category": "memory"
+ },
+ {
+  "id": "2612.05434",
+  "title": "Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights",
+  "authors": "Aisha Ajmal, Elyas Asadi Shamsabadi, Luming Shen, Daniel Dias-da-Costa",
+  "url": "https://arxiv.org/abs/2612.05434",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/weights2fix-training-free-maintenance-of-infrastructure",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.05468",
+  "title": "Generation of Cryptography Algorithms Using AI Agents",
+  "authors": "Ashish Kundu, Ramana Kompella",
+  "url": "https://arxiv.org/abs/2612.05468",
+  "utility": 0.86,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/generation-of-cryptography-algorithms-using-ai-agents",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05531",
+  "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+  "authors": "Run Hao, Zhuoran Tan",
+  "url": "https://arxiv.org/abs/2612.05531",
+  "utility": 0.86,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/steelyourheart-catching-llms-taking-shortcuts-in-vulner",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05593",
+  "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+  "authors": "Max de Leeuw, Cristoffer Leite, Indika Kumara",
+  "url": "https://arxiv.org/abs/2612.05593",
+  "utility": 0.86,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/pvp-intent-conditioned-anomaly-detection-against-tool-p",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05638",
+  "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+  "authors": "Haoxuan Jia, Yang Liu, Yingguang Yang, Feiyu Han...",
+  "url": "https://arxiv.org/abs/2612.05638",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/one-memory-three-interfaces-aligned-latent-codes",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.05815",
+  "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+  "authors": "Tianyuan Wu, Wei Gao, Ruibo Fan, Chaokun Chang...",
+  "url": "https://arxiv.org/abs/2612.05815",
+  "utility": 0.86,
+  "categories": [
+   "cs.DC",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/rsinfer-re-architecting-llm-serving-engines-for-fast",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.05887",
+  "title": "What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions",
+  "authors": "Changjie Liu, Zhuolin Liu, Haobo Zhang, Nan Li...",
+  "url": "https://arxiv.org/abs/2612.05887",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.LG",
+   "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/what-does-my-plan-change-learning-plan-conditioned",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05904",
+  "title": "Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens",
+  "authors": "Péter Ferenc Gyarmati, Trevor Manz, Dominik Moritz, Mennatallah El-Assady",
+  "url": "https://arxiv.org/abs/2612.05904",
+  "utility": 0.86,
+  "categories": [
+   "cs.HC",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/tools-frameworks/where-did-this-come-from-and-why",
+  "skill_category": "tools-frameworks"
+ },
+ {
+  "id": "2612.05963",
+  "title": "Tracepiler: Reasoning Traces as Programs: A Language and Checked Verdicts for Natural-Language Reasoning",
+  "authors": "Yeqi Gao, Xujie Si",
+  "url": "https://arxiv.org/abs/2612.05963",
+  "utility": 0.86,
+  "categories": [
+   "cs.PL",
+   "cs.AI",
+   "cs.LO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/tracepiler-reasoning-traces-as-programs-a-language",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05986",
+  "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+  "authors": "Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu...",
+  "url": "https://arxiv.org/abs/2612.05986",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/abot-world-05-reliable-physical-intelligence-via-scalin",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.05996",
+  "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
+  "authors": "Deepak Kumar Jain",
+  "url": "https://arxiv.org/abs/2612.05996",
+  "utility": 0.86,
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/safe-ir-evidence-constrained-authorization-for-agentic",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.06114",
+  "title": "Emergent Symbols or Reasoning Shortcuts?",
+  "authors": "Xin Zhang, Victor S. Sheng",
+  "url": "https://arxiv.org/abs/2612.06114",
+  "utility": 0.86,
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/emergent-symbols-or-reasoning-shortcuts",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.06137",
+  "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+  "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao...",
+  "url": "https://arxiv.org/abs/2612.06137",
+  "utility": 0.86,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/signals-not-verdicts-stateful-runtime-protection-for",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.06184",
+  "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+  "authors": "Sanae Belfrouh, Fatima Zahra Salmam, Rahhal Errattahi, Owais Mujtaba Khanday...",
+  "url": "https://arxiv.org/abs/2612.06184",
+  "utility": 0.86,
+  "categories": [
+   "cs.HC",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/neuroscience/darijaeeg-an-eeg-corpus-of-imagined-and",
+  "skill_category": "neuroscience"
+ },
+ {
+  "id": "2612.06289",
+  "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+  "authors": "Aditya Dutt, Rong Xue, Benjamin J Kolligs, Junjie Ye...",
+  "url": "https://arxiv.org/abs/2612.06289",
+  "utility": 0.86,
+  "categories": [
+   "cs.RO",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/suga-surgical-gradient-alignment-for-multi-task-robot",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.06308",
+  "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+  "authors": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald",
+  "url": "https://arxiv.org/abs/2612.06308",
+  "utility": 0.86,
+  "categories": [
+   "cs.RO",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/introspective-features-for-failure-prediction-in-vision",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.04756",
+  "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+  "authors": "Pablo Rivas",
+  "url": "https://arxiv.org/abs/2612.04756",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.CR",
+   "quant-ph"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/quantum/shots-are-not-enough-mask-coverage-and",
+  "skill_category": "quantum"
+ },
+ {
+  "id": "2612.04764",
+  "title": "Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters",
+  "authors": "Spurthi Tallam, Hemanth Kumar Kolluru",
+  "url": "https://arxiv.org/abs/2612.04764",
+  "utility": 0.85,
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/systems-engineering/feasible-by-construction-wrong-by-interpretation-a",
+  "skill_category": "systems-engineering"
+ },
+ {
+  "id": "2612.04770",
+  "title": "SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials",
+  "authors": "Matthew Raffel, Alex Mote, Aaron Goyal, Lizhong Chen",
+  "url": "https://arxiv.org/abs/2612.04770",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/speedforce-hardware-aligned-message-passing-for-neural",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.04772",
+  "title": "Low Frequencies Are the Key: Spectral Graphon Estimation",
+  "authors": "Mahalakshmi Sabanayagam, Suk Yee Yong, Asiri Wijesinghe, Cheng Soon Ong...",
+  "url": "https://arxiv.org/abs/2612.04772",
+  "utility": 0.85,
+  "categories": [
+   "stat.ML",
+   "cs.LG",
+   "math.ST"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/math-statistics/low-frequencies-are-the-key-spectral-graphon",
+  "skill_category": "math-statistics"
+ },
+ {
+  "id": "2612.04799",
+  "title": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+  "authors": "Yao-Hui Li, Xin Li, Hasnaa Bennis, Meiju Li...",
+  "url": "https://arxiv.org/abs/2612.04799",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/reinforcement-learning/gear-bridging-the-planner-actor-gap-via-gradient-aligne",
+  "skill_category": "reinforcement-learning"
+ },
+ {
+  "id": "2612.04816",
+  "title": "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
+  "authors": "Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun...",
+  "url": "https://arxiv.org/abs/2612.04816",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.RO"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/did-it-actually-happen-benchmarking-hallucinations-in",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.04831",
+  "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+  "authors": "Yi Wang",
+  "url": "https://arxiv.org/abs/2612.04831",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/memory/longmemos-zero-llm-write-deterministic-long-term-memory",
+  "skill_category": "memory"
+ },
+ {
+  "id": "2612.04833",
+  "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+  "authors": "Ziqi Wen, Ting Xu, Aidi Lin, Kai Yu...",
+  "url": "https://arxiv.org/abs/2612.04833",
+  "utility": 0.85,
+  "categories": [
+   "eess.IV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/a-generalist-world-model-of-human-anatomy",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.04837",
+  "title": "A Token Rendering Perspective on Large Language Model Unlearning",
+  "authors": "Hui Zhang, Wenxing Chen, Xiaojing Chen, Ming Jin...",
+  "url": "https://arxiv.org/abs/2612.04837",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/a-token-rendering-perspective-on-large-language",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.04850",
+  "title": "CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization",
+  "authors": "Hongyaoxing Gu, Keke Li, Zhuoyuan Wu, Hengrui Ma...",
+  "url": "https://arxiv.org/abs/2612.04850",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/chalice-hardware-legal-code-and-scale-optimization-for",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.04853",
+  "title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
+  "authors": "Damodar Dhital, Himal Aryal, Abishek Pokhrel, Mukesh Mani Tripathi",
+  "url": "https://arxiv.org/abs/2612.04853",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.CR"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/beyond-artifact-fidelity-measuring-epistemic-drift-in",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.04912",
+  "title": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
+  "authors": "Yani Feng",
+  "url": "https://arxiv.org/abs/2612.04912",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "math.PR"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/born-fttquantum-inspired-density-estimation-via-neural",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.04928",
+  "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+  "authors": "Xiaokun Sun, Shida Wang, Zhou Tao, Xiang Chen...",
+  "url": "https://arxiv.org/abs/2612.04928",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/learning-memory-update-policies-for-streaming-video",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.04935",
+  "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+  "authors": "Yunwei Jiang, Fanrui Zhang, Kang He, Zizhen Li...",
+  "url": "https://arxiv.org/abs/2612.04935",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/pingparty-real-time-coordination-of-embodied-agent-team",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.04936",
+  "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+  "authors": "Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li...",
+  "url": "https://arxiv.org/abs/2612.04936",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/copanion-towards-a-trustworthy-autonomous-research-agen",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.04967",
+  "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+  "authors": "Mario Michael Krell, Ellen Ma, Sebastian Zuba, Marcus Yearwood",
+  "url": "https://arxiv.org/abs/2612.04967",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/memory/diversity-is-measured-not-assumed-generating-memory",
+  "skill_category": "memory"
+ },
+ {
+  "id": "2612.04972",
+  "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
+  "authors": "Yujing Liu",
+  "url": "https://arxiv.org/abs/2612.04972",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.CL",
+   "q-fin.ST"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/finance/do-large-language-models-chase-trends-evidence",
+  "skill_category": "finance"
+ },
+ {
+  "id": "2612.04985",
+  "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+  "authors": "Haotian Gao, Feng Zhang, Changya Li, Guanghua Yu...",
+  "url": "https://arxiv.org/abs/2612.04985",
+  "utility": 0.85,
+  "categories": [
+   "stat.ML",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/a-survey-of-large-language-model-quantization",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.04990",
+  "title": "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning",
+  "authors": "Haowen Chen, Han Li, Junyu Zhong, Guozhang Chen",
+  "url": "https://arxiv.org/abs/2612.04990",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-reasoning/evoreasoner-geometry-guided-expert-specialization-for-r",
+  "skill_category": "ai-reasoning"
+ },
+ {
+  "id": "2612.05012",
+  "title": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
+  "authors": "Trizal Garg, Aarya Jain, Namah Gupta, Aditya Sharan",
+  "url": "https://arxiv.org/abs/2612.05012",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/beyond-refusal-auditing-internal-representations-after",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05029",
+  "title": "Conserving Relevance in Explaining Transformers with Layer-Wise Relevance Propagation",
+  "authors": "Ukyo Hayashi, Yoshimasa Tsuruoka",
+  "url": "https://arxiv.org/abs/2612.05029",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/conserving-relevance-in-explaining-transformers-with-la",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.05037",
+  "title": "CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion",
+  "authors": "Houze Zhu, Yuan Zhang, Tao Huang",
+  "url": "https://arxiv.org/abs/2612.05037",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/cole-coordinated-learning-and-evolution-of-acceleration",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.05039",
+  "title": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+  "authors": "Haochen Xu, Linduo Huang, Songqiao Han, Minqi Jiang",
+  "url": "https://arxiv.org/abs/2612.05039",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/reconstruction-based-sobolev-supervision-for-time-serie",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.05046",
+  "title": "Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models",
+  "authors": "Bibek Nagpal, Shrisay Shandilya, Soham Kumar, Aditya Sharan...",
+  "url": "https://arxiv.org/abs/2612.05046",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/romanized-hindi-reveals-a-model-dependent-safety-asymme",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.05070",
+  "title": "System Prompt Extraction against Vision-Language Models",
+  "authors": "Khanh Nguyen, Raouf Kerkouche, Mario Fritz, Dimosthenis Karatzas",
+  "url": "https://arxiv.org/abs/2612.05070",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.CR"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/system-prompt-extraction-against-vision-language-models",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05081",
+  "title": "Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank",
+  "authors": "Yihang Zhang, Arif Nurhidayat, Tianhui Tan, Xifeng Ruan...",
+  "url": "https://arxiv.org/abs/2612.05081",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "q-fin.RM"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/finance/symbolic-knowledge-distillation-for-auditable-credit-sc",
+  "skill_category": "finance"
+ },
+ {
+  "id": "2612.05083",
+  "title": "Turing Equivalence and Characterizing P with Chain of Continuous Thought Softmax Transformers",
+  "authors": "Peng Yin, Xiao-Shan Gao",
+  "url": "https://arxiv.org/abs/2612.05083",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-reasoning/turing-equivalence-and-characterizing-p-with-chain",
+  "skill_category": "ai-reasoning"
+ },
+ {
+  "id": "2612.05094",
+  "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+  "authors": "Zihang Li, Kean Shi, Baobao Chang",
+  "url": "https://arxiv.org/abs/2612.05094",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/foveafocus-foveated-width-and-depth-visual-test-time-sc",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05106",
+  "title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
+  "authors": "Wenhao Zhao, Kanglei Zhou, Yuyang Miao, Liyuan Wang",
+  "url": "https://arxiv.org/abs/2612.05106",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/trace-continual-learning-for-pretrained-ecg-foundation",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.05130",
+  "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+  "authors": "Yupeng Zhang, Usman Naseem, Jinman Kim",
+  "url": "https://arxiv.org/abs/2612.05130",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/healthcare-bio/normative-anatomical-modelling-for-fair-glaucoma-diagno",
+  "skill_category": "healthcare-bio"
+ },
+ {
+  "id": "2612.05145",
+  "title": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
+  "authors": "Ao Sun, Yinghao Chen, Shiju Wang, Weilin Zhao...",
+  "url": "https://arxiv.org/abs/2612.05145",
+  "utility": 0.85,
+  "categories": [
+   "cs.DC",
+   "cs.AI",
+   "cs.PF"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/xinfer-elastic-parallelism-and-load-balancing-for",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.05163",
+  "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+  "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu...",
+  "url": "https://arxiv.org/abs/2612.05163",
+  "utility": 0.85,
+  "categories": [
+   "cs.RO",
+   "cs.AI",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/from-visual-questions-to-execution-learning-embodied",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05164",
+  "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+  "authors": "Xiaoran Shang, Zhenyu Wu, Zonglin Li, Tianyao Cai...",
+  "url": "https://arxiv.org/abs/2612.05164",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/gamestation-benchmarking-multimodal-agents-on-long-hori",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05168",
+  "title": "Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms",
+  "authors": "Haoran Li, Chen Wang, Xuchuang Wang",
+  "url": "https://arxiv.org/abs/2612.05168",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "quant-ph"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/quantum/quantum-best-arm-identification-with-limited-round",
+  "skill_category": "quantum"
+ },
+ {
+  "id": "2612.05180",
+  "title": "Placement Matters: Retention-Aware Frequency-Support Windows for Fourier-Domain Parameter-Efficient Fine-Tuning",
+  "authors": "Likhith Gopisetty",
+  "url": "https://arxiv.org/abs/2612.05180",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/placement-matters-retention-aware-frequency-support-win",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.05195",
+  "title": "DLL: Deep Latent Learning via Layer-Wise Latent Supervision",
+  "authors": "Hengda Bao, Jingfei Fang, Qianyu Chen, Lei Gao",
+  "url": "https://arxiv.org/abs/2612.05195",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/general-ml/dll-deep-latent-learning-via-layer-wise-latent",
+  "skill_category": "general-ml"
+ },
+ {
+  "id": "2612.05200",
+  "title": "SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models",
+  "authors": "Shuquan Man, Kai Tong, Xiang Tan, Kaixuan Chen...",
+  "url": "https://arxiv.org/abs/2612.05200",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/sled-lora-streaming-lora-expert-discovery-for-metadata",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05239",
+  "title": "Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification",
+  "authors": "Dubravko Ćulibrk, Nikola Marić, Filip Josifljević, Boshko Koloski...",
+  "url": "https://arxiv.org/abs/2612.05239",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/belay-that-token-free-spatial-priors-for",
+  "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.05286",
+  "title": "KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference",
+  "authors": "Heshen Zhan, Ziwei Zhu, Jiahao Li, Size Zheng...",
+  "url": "https://arxiv.org/abs/2612.05286",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/kacobench-kernel-algorithm-co-optimization-for-neural-n",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05290",
+  "title": "ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction",
+  "authors": "Zezhen Ding, Tianlong Chen, Jiheng Zhang",
+  "url": "https://arxiv.org/abs/2612.05290",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/security-privacy/exab-opt-reducing-exact-payload-exposure-in-llm-based-o",
+  "skill_category": "security-privacy"
+ },
+ {
+  "id": "2612.05351",
+  "title": "PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost",
+  "authors": "Tianyi Chen, Christina Huang, Jiachen Sun, Anil Ramakrishna...",
+  "url": "https://arxiv.org/abs/2612.05351",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/deployment-optimization/ptmo-enable-neural-network-for-elastic-matryoshka",
+  "skill_category": "deployment-optimization"
+ },
+ {
+  "id": "2612.05460",
+  "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+  "authors": "Jiaquan Zhang, Yunbo Long, Pengze Li, Zihang Zeng...",
+  "url": "https://arxiv.org/abs/2612.05460",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/nlp-llm/solving-one-problem-with-another-linear-cost-diffusion",
+  "skill_category": "nlp-llm"
+ },
+ {
+  "id": "2612.05598",
+  "title": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+  "authors": "Chiheb Ben Hammouda, Maksim Chupin, Raul Tempone",
+  "url": "https://arxiv.org/abs/2612.05598",
+  "utility": 0.85,
+  "categories": [
+   "stat.ML",
+   "cs.LG",
+   "math.NA",
+   "math.PR"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/physics-math/tensor-train-importance-sampling-for-unbiased-estimatio",
+  "skill_category": "physics-math"
+ },
+ {
+  "id": "2612.05648",
+  "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+  "authors": "Sida He, Lingxi Xie, Yunning Cao, Pengfei Chen...",
+  "url": "https://arxiv.org/abs/2612.05648",
+  "utility": 0.85,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/evidence-grounded-trajectory-diagnosis-for-robot-harnes",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05701",
+  "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+  "authors": "Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu...",
+  "url": "https://arxiv.org/abs/2612.05701",
+  "utility": 0.85,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/levels-of-embodied-intelligence-a-vision-and",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.05973",
+  "title": "Curriculum Learning-Based Agent for Approximate Quantum State Preparation",
+  "authors": "Marco Mordacci, Michele Amoretti",
+  "url": "https://arxiv.org/abs/2612.05973",
+  "utility": 0.85,
+  "categories": [
+   "quant-ph",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/quantum/curriculum-learning-based-agent-for-approximate-quantum",
+  "skill_category": "quantum"
+ },
+ {
+  "id": "2612.06139",
+  "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+  "authors": "Frederic Lemieux, Shadi Abouzeid",
+  "url": "https://arxiv.org/abs/2612.06139",
+  "utility": 0.85,
+  "categories": [
+   "cs.CY",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/ai-safety-eval/deviant-machines-20-mertons-adaptations-from-conformity",
+  "skill_category": "ai-safety-eval"
+ },
+ {
+  "id": "2612.06259",
+  "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+  "authors": "Kehlani Fay, Michael Tolley, Sha Yi, Xiaolong Wang",
+  "url": "https://arxiv.org/abs/2612.06259",
+  "utility": 0.85,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/multi-agent-rl/language-to-co-design-l2d-towards-self-evolving",
+  "skill_category": "multi-agent-rl"
+ },
+ {
+  "id": "2612.06309",
+  "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+  "authors": "Ryo Sakai, Kohei Suzuki",
+  "url": "https://arxiv.org/abs/2612.06309",
+  "utility": 0.85,
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/quantum/low-entanglement-tensor-network-reservoir-computing-wit",
+  "skill_category": "quantum"
+ },
+ {
+  "id": "2612.06312",
+  "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+  "authors": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
+  "url": "https://arxiv.org/abs/2612.06312",
+  "utility": 0.85,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-03",
+  "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/training-expressive-video-diffusion-world-models-from",
+  "skill_category": "vision-generative"
  }
 ]
