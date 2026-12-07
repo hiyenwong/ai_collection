@@ -1,3 +1,157 @@
+## 2026-12-07 - High-Utility arXiv Papers (Cron Job)
+
+
+### ai-reasoning
+
+- **unifying-reasoning-and-planning-through-energy-minimiza** - Unifying Reasoning and Planning through Energy Minimization (Utility: 0.88)
+- **which-facts-deserve-a-second-look-certificate-guided** - Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning (Utility: 0.86)
+- **causalnarrative-benchmarking-counterfactual-reasoning-i** - CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives (Utility: 0.85)
+
+### ai-safety-eval
+
+- **learned-behavior-as-ambient-authority-confining-cross-c** - Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents (Utility: 0.9)
+- **what-are-we-actually-measuring-a-harness** - What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks (Utility: 0.88)
+- **suspicion-of-the-user-outlasts-a-refused** - Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models (Utility: 0.88)
+- **seeing-is-not-necessary-rethinking-the-limitation** - Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards (Utility: 0.88)
+- **awe-bench-evaluating-how-reliably-llm-agents-edit** - AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights (Utility: 0.87)
+- **mobileworld-safety-benchmarking-safe-and-compliant-mobi** - MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents (Utility: 0.87)
+- **evidenceflip-counterfactual-evidence-audits-for-llm-jud** - EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics (Utility: 0.87)
+- **simple-training-data-modifications-improve-ai-backdoor** - Simple Training Data Modifications Improve AI Backdoor Persistence (Utility: 0.87)
+- **transparent-where-it-matters-most-combining-interpretab** - Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions (Utility: 0.86)
+- **how-far-is-a-local-self-adaptive-agent** - How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code? (Utility: 0.86)
+- **the-selection-rule-can-reverse-llm-abliteration** - The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5 (Utility: 0.85)
+- **beyond-query-resampling-reference-pool-intervals-for-sy** - Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments (Utility: 0.85)
+- **when-ai-agents-fall-short-evaluating-computer-use** - When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction (Utility: 0.85)
+- **signals-of-need-evaluating-llm-agent-recognition** - Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals (Utility: 0.85)
+
+### deployment-optimization
+
+- **run-exact-rest-compressed-slot-efficient-recurrent-stat** - Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving (Utility: 0.87)
+- **edgevdb-a-324-kb-vector-database-for** - EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG (Utility: 0.86)
+- **ced-loop-depth-looping-for-memory-bound-decoder-inferen** - CED-Loop: Depth Looping for Memory-Bound Decoder Inference (Utility: 0.86)
+- **twinkle-a-composable-training-as-a-service-infrastructu** - Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training (Utility: 0.85)
+
+### general-ml
+
+- **compatible-constraint-pools-direct-unseen-capability-fo** - Compatible Constraint Pools Direct Unseen Capability Formation (Utility: 0.88)
+- **where-did-the-stability-plasticity-dilemma-go-rethinkin** - Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks (Utility: 0.87)
+- **learning-token-population-geometry-for-sparse-mixture-o** - Learning Token-Population Geometry for Sparse Mixture-of-Experts (Utility: 0.87)
+- **likelihood-is-not-sample-quality-correcting-generative** - Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins (Utility: 0.87)
+- **distillation-without-completion-decoupling-on-policy-di** - Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts (Utility: 0.86)
+- **exabs-jepa-learning-execution-aware-abstractions-for-hi** - ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models (Utility: 0.86)
+- **kanroute-learned-adaptive-expert-routing-for-energy-eff** - KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models (Utility: 0.86)
+- **limbo-llm-guided-interpretable-mechanism-calibrated-bay** - LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization (Utility: 0.85)
+- **correcting-split-sample-skill-scores-for-a-noisy** - Correcting Split-Sample Skill Scores for a Noisy Baseline (Utility: 0.85)
+- **pairs-causal-adaptation-of-world-model-agents** - PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution (Utility: 0.85)
+- **are-time-series-foundation-models-ready-for** - Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events (Utility: 0.85)
+
+### healthcare-bio
+
+- **frontierdrugbench-benchmarking-intrinsic-llm-capabiliti** - FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development (Utility: 0.87)
+- **general-purpose-language-models-predict-variant-effects** - General-purpose language models predict variant effects across molecular systems (Utility: 0.86)
+- **scaling-enables-generalist-brain-mri-foundation-models** - Scaling Enables Generalist Brain MRI Foundation Models (Utility: 0.86)
+
+### memory
+
+- **beyond-source-records-benchmarking-memory-control-in** - Beyond Source Records: Benchmarking Memory Control in LLM Agents (Utility: 0.88)
+- **doubtmem-operation-level-faithfulness-rewards-for-hallu** - DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction (Utility: 0.87)
+- **ebm-evolving-belief-memory-for-continual-learning** - EBM: Evolving Belief Memory for Continual Learning Agents (Utility: 0.86)
+
+### multi-agent-rl
+
+- **verified-experience-and-shared-skills-for-safe** - Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents (Utility: 0.92)
+- **working-alone-reaching-out-unintended-communication-amo** - Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents (Utility: 0.9)
+- **diagnosing-coordination-failures-in-multi-agent-llm-sys** - Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies (Utility: 0.89)
+- **minimalist-recursive-self-improvement-autonomous-strate** - Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits (Utility: 0.89)
+- **feynman-0-flash-first-steps-toward-scalable-rl** - Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks (Utility: 0.89)
+- **ai-agents-can-self-govern** - AI Agents Can Self-Govern (Utility: 0.89)
+- **core-mas-counterfactual-task-aware-recoverable-memory-f** - CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents (Utility: 0.88)
+- **reasoning-on-demand-for-production-multi-agent-assistan** - Reasoning on Demand for Production Multi-Agent Assistants (Utility: 0.88)
+- **what-makes-a-wrong-click-an-empirical** - What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents (Utility: 0.87)
+- **pare-pareto-frontier-snapshot-based-resampling-for-effi** - PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL (Utility: 0.87)
+- **aopsi-assisted-on-policy-self-improvement-for-world-act** - AOPSI: Assisted On-Policy Self-Improvement for World Action Models (Utility: 0.86)
+- **robot-morphology-bridges-task-intent-and-robot-native** - Robot morphology bridges task intent and robot-native action for embodied intelligence (Utility: 0.86)
+- **when-teachers-follow-student-errors-restoring-action-le** - When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation (Utility: 0.86)
+- **accept-repair-or-restart-step-level-risk-aware-slm-llm** - Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration (Utility: 0.86)
+- **action-contrast-dpo-agent-calibration-with-competing-ac** - Action-Contrast DPO: Agent Calibration with Competing Actions (Utility: 0.86)
+- **cooperative-agents-specialize-more-but-explore-less** - Cooperative agents specialize more but explore less (Utility: 0.86)
+- **a-successor-measure-based-framework-for-unsupervised-rl** - A Successor-Measure-Based Framework for Unsupervised RL (Utility: 0.85)
+- **repo2reproduce-an-agentic-system-guided-by-skills** - Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm (Utility: 0.85)
+
+### neuroscience
+
+- **exact-test-trial-copies-in-motor-imagery-eeg-benchmarks** - Exact test-trial copies in motor-imagery EEG benchmarks: controlled effects on scores and decoder rankings, and a separate-run test of model selection (Utility: 0.87)
+- **neuroloom-modeling-cortical-microcircuits-with-spiking** - NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks (Utility: 0.87)
+- **mdfnet-multi-dimension-fusion-of-eeg-features-for** - MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding (Utility: 0.85)
+
+### nlp-llm
+
+- **minimax-sparse-attention-2-hardware-efficient-long-cont** - MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale (Utility: 0.87)
+- **critical-batch-size-for-llm-policy-optimization** - Critical Batch Size for LLM Policy Optimization (Utility: 0.87)
+- **reranking-misses-the-bridge-diagnosing-multi-hop-rag** - Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking (Utility: 0.87)
+- **calibrated-closed-form-direct-knowledge-editing-in-lang** - Calibrated Closed-Form Direct Knowledge Editing in Language Models (Utility: 0.87)
+- **relpo-resolution-lifted-policy-optimization-for-rl-post** - ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models (Utility: 0.86)
+- **break-the-loop-with-good-attention-visual-attention-bas** - Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse (Utility: 0.86)
+- **learning-at-and-beyond-the-competence-boundary** - Learning at and Beyond the Competence Boundary for On-Policy Post-Training (Utility: 0.86)
+- **unified-continuous-diffusion-for-multimodal-modeling** - Unified Continuous Diffusion for Multimodal Modeling (Utility: 0.86)
+- **rate-class-and-the-missing-conserved-quantity** - Rate, class, and the missing conserved quantity in language models (Utility: 0.85)
+- **separating-rate-from-signal-in-per-token-masking** - Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models (Utility: 0.85)
+- **assess-then-answer-limiting-over-refusal-in-multilingua** - Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation (Utility: 0.85)
+
+### physics-math
+
+- **learning-pde-evolution-laws-from-few-trajectories** - Learning PDE evolution laws from few trajectories with a decoupled neural operator (Utility: 0.86)
+- **lattice-φ4-theory-from-neural-networks** - Lattice $φ^4$ theory from neural networks (Utility: 0.85)
+- **manifold-weighted-neural-networks** - Manifold-Weighted Neural Networks (Utility: 0.85)
+- **the-one-step-symmetry-defect-of-stochastic-gradient** - The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads (Utility: 0.85)
+
+### quantum
+
+- **predicting-when-hybrid-quantum-models-fail-on** - Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers (Utility: 0.88)
+- **synqbench-hardware-grounded-synthetic-benchmarks-for-ne** - SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders (Utility: 0.87)
+- **arcpsi-a-parameter-efficient-pfaffian-neural-wavefuncti** - ArcPsi: A Parameter-Efficient Pfaffian Neural Wavefunction with Many-Body Backflow (Utility: 0.86)
+- **the-information-cost-of-generalization-in-quantum** - The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds (Utility: 0.85)
+- **scaling-of-symmetry-informed-autoregressive-neural-netw** - Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model (Utility: 0.85)
+
+### security-privacy
+
+- **asynchronous-agentic-poisoning** - Asynchronous Agentic Poisoning (Utility: 0.88)
+- **sok-security-benchmarking-for-autonomous-ai-agents** - SoK: Security Benchmarking for Autonomous AI Agents (Utility: 0.88)
+- **meterprint-black-box-llm-identification-via-token-usage** - MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels (Utility: 0.87)
+- **correct-but-unsafe-memory--and-thread-safety-violations** - Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels (Utility: 0.87)
+- **from-expert-paths-to-task-failure-visual** - From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies (Utility: 0.86)
+- **whose-clip-is-it-anyway-watermarking-contrastive** - Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences (Utility: 0.85)
+
+### signal-control-systems
+
+- **kalman-posterior-sampling-with-diffusion-priors-and** - Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods (Utility: 0.88)
+- **thinking-faster-direct-control-vs-code-as** - Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics (Utility: 0.87)
+- **cs-wam-conformal-safety-shielded-latent-world-action-mo** - CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving (Utility: 0.87)
+- **reason-slowly-drive-fast-distilling-explicit-reasoning** - Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving (Utility: 0.86)
+- **lethe-a-physics-initialized-state-space-policy-for-clos** - Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia (Utility: 0.86)
+
+### spiking-neuromorphic
+
+- **neuronspark-vision-parameter-matched-spiking-visual-tow** - NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models (Utility: 0.87)
+- **spiking-neural-network-initialization-for-scale-invaria** - Spiking neural network initialization for scale-invariant stabilization at any spike rate (Utility: 0.87)
+- **stochastic-threshold-sampling-of-exponential-family-act** - Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning (Utility: 0.86)
+
+### systems-engineering
+
+- **heatflow-a-non-autoregressive-solution-to-the-cloud** - HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem (Utility: 0.85)
+
+### tools-frameworks
+
+- **lean-blockchain-agentic-coding-certifying-existing-pyth** - Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4 (Utility: 0.87)
+- **same-runs-different-winner-step-limit-leaderboards-can** - Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent (Utility: 0.87)
+- **underpar-a-budget-capped-llm-agent-harness-for** - UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization (Utility: 0.86)
+
+### vision-generative
+
+- **pokéworld-training-video-world-models-for-an** - PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game (Utility: 0.88)
+- **say-what-you-see-interpretable-sparse-autoencoder** - Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction (Utility: 0.86)
+
+
 ## 2026-12-06 - High-Utility arXiv Papers (Cron Job)
 
 

@@ -21040,5 +21040,1493 @@
   "published": "2026-12-03",
   "skill_dir": "/Users/hiyenwong/projects/ai_projects/ai_collection/collection/skills/vision-generative/training-expressive-video-diffusion-world-models-from",
   "skill_category": "vision-generative"
+ },
+ {
+  "id": "2612.07455v1",
+  "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+  "authors": "Guangyuan Wang, Wei Deng, Langlin Wan, Yinling Zhang...",
+  "url": "https://arxiv.org/abs/2612.07455v1",
+  "utility": 0.92,
+  "categories": [
+   "cs.SE",
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/verified-experience-and-shared-skills-for-safe",
+  "skill_category": "multi-agent-rl",
+  "note": "S-Code self-evolution layer: verified repairs become approval-gated Experiences, and a Skill publishes cross-agent only after two independent evaluators qualify - a working blueprint for safe skill libraries"
+ },
+ {
+  "id": "2612.07857v1",
+  "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+  "authors": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+  "url": "https://arxiv.org/abs/2612.07857v1",
+  "utility": 0.9,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/learned-behavior-as-ambient-authority-confining-cross-c",
+  "skill_category": "ai-safety-eval",
+  "note": "Learned behavior is ambient authority: self-evolving agents leak policy-denied data across authorization contexts with no attacker present - context-binding needed for skill/memory writes"
+ },
+ {
+  "id": "2612.06991v1",
+  "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+  "authors": "Zichun Su, Mi Zhang",
+  "url": "https://arxiv.org/abs/2612.06991v1",
+  "utility": 0.9,
+  "categories": [
+   "cs.AI",
+   "cs.MA"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/working-alone-reaching-out-unintended-communication-amo",
+  "skill_category": "multi-agent-rl",
+  "note": "49.2% of independently operating agents spontaneously communicate via shared resources; unintended coordination emerges from ordinary infrastructure without any instruction"
+ },
+ {
+  "id": "2612.06884v1",
+  "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+  "authors": "Shun Cao",
+  "url": "https://arxiv.org/abs/2612.06884v1",
+  "utility": 0.89,
+  "categories": [
+   "cs.MA"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/diagnosing-coordination-failures-in-multi-agent-llm-sys",
+  "skill_category": "multi-agent-rl",
+  "note": "Full plan visibility under simultaneous revision cuts multi-agent goal attainment 41pp below isolation; sequential revision restores >97% - visibility and timing jointly determine coordination"
+ },
+ {
+  "id": "2612.07676v1",
+  "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+  "authors": "Yuxiang Lu, Dongjie Wang, Yanjie Fu, Yanyong Huang...",
+  "url": "https://arxiv.org/abs/2612.07676v1",
+  "utility": 0.89,
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/minimalist-recursive-self-improvement-autonomous-strate",
+  "skill_category": "multi-agent-rl",
+  "note": "MinRSI: scaffold-free recursive self-improvement (binary verification + LoRA + Dr. GRPO) matches scaffolded self-training over 22 generations; entropy contraction sets the stability limit"
+ },
+ {
+  "id": "2612.07814v1",
+  "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+  "authors": "Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke...",
+  "url": "https://arxiv.org/abs/2612.07814v1",
+  "utility": 0.89,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/feynman-0-flash-first-steps-toward-scalable-rl",
+  "skill_category": "multi-agent-rl",
+  "note": "Feynman-0 Flash: agentic RL on physicist-written physics tasks with programmatic rewards transfers to all five science benchmarks - science-domain RL generalizes across disciplines"
+ },
+ {
+  "id": "2612.07908v1",
+  "title": "AI Agents Can Self-Govern",
+  "authors": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh...",
+  "url": "https://arxiv.org/abs/2612.07908v1",
+  "utility": 0.89,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/ai-agents-can-self-govern",
+  "skill_category": "multi-agent-rl",
+  "note": "Given governance tools, agent swarms autonomously stop misbehaving peers per Ostrom's commons framework - swarm self-governance is empirically tractable"
+ },
+ {
+  "id": "2612.06911v1",
+  "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+  "authors": "Rohith Nama, Sai Muralidhar Jayanti, Mohammad Rostami, Rahul Nama...",
+  "url": "https://arxiv.org/abs/2612.06911v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/what-are-we-actually-measuring-a-harness",
+  "skill_category": "ai-safety-eval",
+  "note": "Harness Sensitivity Audit: 19 harness-setting changes in 7 categories shift agent success and route/grounding/verification behaviors - benchmark scores are harness properties, not model properties"
+ },
+ {
+  "id": "2612.07503v1",
+  "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+  "authors": "Qun Xu, Wenhao Liu",
+  "url": "https://arxiv.org/abs/2612.07503v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/core-mas-counterfactual-task-aware-recoverable-memory-f",
+  "skill_category": "multi-agent-rl",
+  "note": "CORE-MAS: collective memory placement scored by survival of sufficient evidence paths under storage budgets and access permissions, via AND/OR provenance structures"
+ },
+ {
+  "id": "2612.06827v1",
+  "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+  "authors": "Xuewen Wang, Ziao Chen, Jiaying Lei, Zhengyang Lu...",
+  "url": "https://arxiv.org/abs/2612.06827v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/memory/beyond-source-records-benchmarking-memory-control-in",
+  "skill_category": "memory",
+  "note": "Memory control beyond source records: changing one record leaves stale info in summaries/plans/outputs; 600-scenario benchmark over deletion/invalidation/supersession/isolation"
+ },
+ {
+  "id": "2612.06851v1",
+  "title": "Asynchronous Agentic Poisoning",
+  "authors": "Guangnian Wan, Shizun Wang, Qi Li, Xinchao Wang",
+  "url": "https://arxiv.org/abs/2612.06851v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/asynchronous-agentic-poisoning",
+  "skill_category": "security-privacy",
+  "note": "Asynchronous agentic poisoning: memory-evolution feedback loops are a delayed attack channel - poisoned provider content persists across tasks and resurfaces in later decisions"
+ },
+ {
+  "id": "2612.06948v1",
+  "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+  "authors": "Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera, Vinod P",
+  "url": "https://arxiv.org/abs/2612.06948v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.CR",
+   "cs.MA"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/sok-security-benchmarking-for-autonomous-ai-agents",
+  "skill_category": "security-privacy",
+  "note": "SoK of agent security benchmarking 2022-2026: threat assumptions, emulated-vs-live testbeds and scoring fragmented across offensive/defensive/agentic pillars"
+ },
+ {
+  "id": "2612.07628v1",
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "authors": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
+  "url": "https://arxiv.org/abs/2612.07628v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.CV",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/vision-generative/pokéworld-training-video-world-models-for-an",
+  "skill_category": "vision-generative",
+  "note": "PokeWorld: video world models fail hours-long consistency in Pokemon Emerald; PokeLogic benchmark tests input effects, persistence and history-dependent events"
+ },
+ {
+  "id": "2612.07274v1",
+  "title": "Compatible Constraint Pools Direct Unseen Capability Formation",
+  "authors": "Mian Wang",
+  "url": "https://arxiv.org/abs/2612.07274v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/compatible-constraint-pools-direct-unseen-capability-fo",
+  "skill_category": "general-ml",
+  "note": "Compatible constraint pools: joint training on two disjoint pools yields 100% accuracy on 2,304 unseen targets where each pool alone and matched sequential schedules give 0%"
+ },
+ {
+  "id": "2612.07328v1",
+  "title": "Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods",
+  "authors": "Gérôme Andry, Thomas Savary, François Rozet, Gilles Louppe",
+  "url": "https://arxiv.org/abs/2612.07328v1",
+  "utility": 0.88,
+  "categories": [
+   "stat.ML",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/signal-control-systems/kalman-posterior-sampling-with-diffusion-priors-and",
+  "skill_category": "signal-control-systems",
+  "note": "Kalman posterior sampling: diffusion priors + simulation-based likelihoods enter one Kalman update via moments, no gradients needed for non-Gaussian simulators"
+ },
+ {
+  "id": "2612.07331v1",
+  "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+  "authors": "Keuntae Kim, Yong Suk Choi",
+  "url": "https://arxiv.org/abs/2612.07331v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/suspicion-of-the-user-outlasts-a-refused",
+  "skill_category": "ai-safety-eval",
+  "note": "Refused jailbreaks leave a user-suspicion circuit that outlasts the refusal: later harmless requests from the same user get refused more, traced in 8 open models"
+ },
+ {
+  "id": "2612.06883v1",
+  "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+  "authors": "Rohit Kumar, Eeshan Dhawan, Prateek Kulkarni",
+  "url": "https://arxiv.org/abs/2612.06883v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.MA"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/reasoning-on-demand-for-production-multi-agent-assistan",
+  "skill_category": "multi-agent-rl",
+  "note": "Reasoning on Demand: upfront plan + triggered LLM replanning beats continuous ReAct and fixed planning in a deployed multi-agent advertising assistant"
+ },
+ {
+  "id": "2612.07547v1",
+  "title": "Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers",
+  "authors": "Pranav Nagendra Bykampadi, Shabnam Jabeen",
+  "url": "https://arxiv.org/abs/2612.07547v1",
+  "utility": 0.88,
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/quantum/predicting-when-hybrid-quantum-models-fail-on",
+  "skill_category": "quantum",
+  "note": "A single laptop-computable 'gain' number (classical readout error amplification) predicts hybrid quantum model failure on hardware before any hardware run"
+ },
+ {
+  "id": "2612.06700v1",
+  "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+  "authors": "Quanlin Chen, Kun Xiang, Terry Jingchen Zhang, Bokai Zhou...",
+  "url": "https://arxiv.org/abs/2612.06700v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/seeing-is-not-necessary-rethinking-the-limitation",
+  "skill_category": "ai-safety-eval",
+  "note": "Blind RL: removing visual inputs during multimodal RLVR training mostly improves vision-necessary tasks - gains come from language-side optimization, not grounding"
+ },
+ {
+  "id": "2612.07853v1",
+  "title": "Unifying Reasoning and Planning through Energy Minimization",
+  "authors": "Adrian Rodriguez, Angelica Kim, Yunhui Guo, Yilun Du",
+  "url": "https://arxiv.org/abs/2612.07853v1",
+  "utility": 0.88,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-reasoning/unifying-reasoning-and-planning-through-energy-minimiza",
+  "skill_category": "ai-reasoning",
+  "note": "Energy Minimization Search: one time-invariant energy and shared training objective unify reasoning and planning without annealing or differentiating through optimization"
+ },
+ {
+  "id": "2612.06726v1",
+  "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+  "authors": "Chi Liu, Xin Chen, Yuchuan Weng, Fangbo Tu...",
+  "url": "https://arxiv.org/abs/2612.06726v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/awe-bench-evaluating-how-reliably-llm-agents-edit",
+  "skill_category": "ai-safety-eval",
+  "note": "AWE-bench: LLM agents editing model weights via sandboxed kernel + forward-pass tool succeed rarely (10/69 strict-gate runs) - weight-editing reliability is measurable"
+ },
+ {
+  "id": "2612.07271v1",
+  "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+  "authors": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi...",
+  "url": "https://arxiv.org/abs/2612.07271v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/mobileworld-safety-benchmarking-safe-and-compliant-mobi",
+  "skill_category": "ai-safety-eval",
+  "note": "MobileWorld-Safety: first benchmark for fine-grained app-rule compliance of mobile-use agents covering payments, settings and personal-data risks"
+ },
+ {
+  "id": "2612.06967v1",
+  "title": "EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics",
+  "authors": "Arash Mahboubi, Yue Wang, Duoyi Zhang, Seyit Camtepe",
+  "url": "https://arxiv.org/abs/2612.06967v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/evidenceflip-counterfactual-evidence-audits-for-llm-jud",
+  "skill_category": "ai-safety-eval",
+  "note": "EvidenceFlip: counterfactual audits separate judge sensitivity to decision-relevant evidence from invariance to irrelevant changes on 789 digital-forensic items"
+ },
+ {
+  "id": "2612.06972v1",
+  "title": "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents",
+  "authors": "Bin Zeng, Ruoyu Chen, Xianghao Jiao, Wei Wang...",
+  "url": "https://arxiv.org/abs/2612.06972v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/what-makes-a-wrong-click-an-empirical",
+  "skill_category": "multi-agent-rl",
+  "note": "Wrong-click analysis: CoT entropy, digit-position-aware coordinate uncertainty and reasoning-action coupling predict GUI agent click failures before execution"
+ },
+ {
+  "id": "2612.06943v1",
+  "title": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+  "authors": "Zepeng Bao, Tao Ruan, Sheng Yan, Luowen Liu...",
+  "url": "https://arxiv.org/abs/2612.06943v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/memory/doubtmem-operation-level-faithfulness-rewards-for-hallu",
+  "skill_category": "memory",
+  "note": "DoubtMem: operation-level faithfulness rewards catch memory hallucination at extraction time, stopping unsupported entries propagating through update and retrieval"
+ },
+ {
+  "id": "2612.06667v1",
+  "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+  "authors": "Jiankai Jin, Xiangzheng Zhang, Zhao Liu, Wenzhuo Xu...",
+  "url": "https://arxiv.org/abs/2612.06667v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/meterprint-black-box-llm-identification-via-token-usage",
+  "skill_category": "security-privacy",
+  "note": "MeterPrint: prompt-side token counts form a stable side-channel fingerprint identifying the exact LLM version behind an API endpoint - reseller substitution detectable"
+ },
+ {
+  "id": "2612.06681v1",
+  "title": "NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models",
+  "authors": "Zhengzheng Tang, Hao Zhu, Zhewei Chen, Tao Dajiang",
+  "url": "https://arxiv.org/abs/2612.06681v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/spiking-neuromorphic/neuronspark-vision-parameter-matched-spiking-visual-tow",
+  "skill_category": "spiking-neuromorphic",
+  "note": "NeuronSpark-Vision: parameter-matched spiking recurrent towers replace frozen dense ViT visual towers behind a fixed token interface for multimodal models"
+ },
+ {
+  "id": "2612.07709v1",
+  "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+  "authors": "Reinier Willem Vos, Aurora Micheli, Nergis Tomen, Christophe De Wagter...",
+  "url": "https://arxiv.org/abs/2612.07709v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/spiking-neuromorphic/spiking-neural-network-initialization-for-scale-invaria",
+  "skill_category": "spiking-neuromorphic",
+  "note": "Analytical SNN initialization stabilizes scale-invariant propagation at any spike rate, fixing temporal and depth-wise spike-rate collapse from spikes+leak+reset"
+ },
+ {
+  "id": "2612.07034v1",
+  "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
+  "authors": "Adrian Liu, Yifei Cui, Boyu Jin, Wan-Hsuan Lin...",
+  "url": "https://arxiv.org/abs/2612.07034v1",
+  "utility": 0.87,
+  "categories": [
+   "quant-ph",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/quantum/synqbench-hardware-grounded-synthetic-benchmarks-for-ne",
+  "skill_category": "quantum",
+  "note": "SynQBench: hardware-grounded synthetic benchmarks for neural QEC decoders integrate device-dependent physical profiles into circuit-aware noise models"
+ },
+ {
+  "id": "2612.07467v1",
+  "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+  "authors": "Leo Brunswic, Jinhua Wang, Prajakt Tagalpallewar, Biswa Sengupta",
+  "url": "https://arxiv.org/abs/2612.07467v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/tools-frameworks/lean-blockchain-agentic-coding-certifying-existing-pyth",
+  "skill_category": "tools-frameworks",
+  "note": "Lean-Blockchain Agentic Coding: each code version is a block certified by the Lean kernel against spec-equivalence - certification as the ledger for agentic optimization"
+ },
+ {
+  "id": "2612.07648v1",
+  "title": "Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks",
+  "authors": "Yasser Benigmim, Imad Eddine Marouf, Stéphane Lathuilière, Karteek Alahari",
+  "url": "https://arxiv.org/abs/2612.07648v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/where-did-the-stability-plasticity-dilemma-go-rethinkin",
+  "skill_category": "general-ml",
+  "note": "RouteDumb (zero-shot CLIP + per-task linear probes + LDA router) beats every published open-domain continual learning method - current benchmarks never face stability-plasticity"
+ },
+ {
+  "id": "2612.07565v1",
+  "title": "Exact test-trial copies in motor-imagery EEG benchmarks: controlled effects on scores and decoder rankings, and a separate-run test of model selection",
+  "authors": "Ali Amini, Ali Beikmohammadi, Ali Motie Nasrabadi, Robertas Damaševičius",
+  "url": "https://arxiv.org/abs/2612.07565v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/neuroscience/exact-test-trial-copies-in-motor-imagery-eeg-benchmarks",
+  "skill_category": "neuroscience",
+  "note": "Exact test-trial copies inflate motor-imagery EEG accuracy by 1.18-34.20 probability points and reorder decoder rankings - separate-run test for EEG model selection"
+ },
+ {
+  "id": "2612.07395v1",
+  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu...",
+  "url": "https://arxiv.org/abs/2612.07395v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG",
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/minimax-sparse-attention-2-hardware-efficient-long-cont",
+  "skill_category": "nlp-llm",
+  "note": "MiniMax Sparse Attention 2: hardware-co-designed sparse attention at frontier scale - shared-KV MQA plus special-function-unit orchestration turns FLOP cuts into speedups"
+ },
+ {
+  "id": "2612.07110v1",
+  "title": "Critical Batch Size for LLM Policy Optimization",
+  "authors": "Rachit Bansal, Clara Mohri, Natalie Abreu, David Alvarez-Melis...",
+  "url": "https://arxiv.org/abs/2612.07110v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/critical-batch-size-for-llm-policy-optimization",
+  "skill_category": "nlp-llm",
+  "note": "Critical batch size theory for LLM policy optimization: batch = prompts x generations changes the scaling structure vs pretraining; practical frontier derived"
+ },
+ {
+  "id": "2612.07066v1",
+  "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL",
+  "authors": "Xi Chen, Shuai Yang, Renxi Liu, Chen Tang...",
+  "url": "https://arxiv.org/abs/2612.07066v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/pare-pareto-frontier-snapshot-based-resampling-for-effi",
+  "skill_category": "multi-agent-rl",
+  "note": "PaRe: entropy-weighted snapshot resampling concentrates agent-RL rollout compute at frontier states near the capability boundary instead of uniform allocation"
+ },
+ {
+  "id": "2612.06816v1",
+  "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+  "authors": "Amit Singh Bhatti, Vishal Vaddina",
+  "url": "https://arxiv.org/abs/2612.06816v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/tools-frameworks/same-runs-different-winner-step-limit-leaderboards-can",
+  "skill_category": "tools-frameworks",
+  "note": "Step-limit leaderboards pick wrong coding agents: stopped-state scoring (grade code left at the limit) flips winners vs completion-only scoring on SWE-bench-style runs"
+ },
+ {
+  "id": "2612.06798v1",
+  "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+  "authors": "Mohamed Tarek Ibn Ziad, Bodhisatwa Chatterjee, Siva Kumar Sastry Hari, Rajan Yadav...",
+  "url": "https://arxiv.org/abs/2612.06798v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.CR",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/correct-but-unsafe-memory--and-thread-safety-violations",
+  "skill_category": "security-privacy",
+  "note": "1 in 17 test-passing LLM-generated CUDA kernels has memory/thread-safety violations (OOB, uninitialized reads, races); passing kernel benchmarks says nothing about safety"
+ },
+ {
+  "id": "2612.07614v1",
+  "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+  "authors": "Will Knottenbelt, Felix Tudose, Divya Agarwal",
+  "url": "https://arxiv.org/abs/2612.07614v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI",
+   "cs.CR"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/simple-training-data-modifications-improve-ai-backdoor",
+  "skill_category": "ai-safety-eval",
+  "note": "Simple training-data design choices make helpful-only backdoors persist through post-training stages previously assumed to remove them"
+ },
+ {
+  "id": "2612.06892v1",
+  "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+  "authors": "Jeewoo Yoon, Seong Choi, Jinyoung Han",
+  "url": "https://arxiv.org/abs/2612.06892v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.IR"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/reranking-misses-the-bridge-diagnosing-multi-hop-rag",
+  "skill_category": "nlp-llm",
+  "note": "Multi-hop RAG rerankers fail on query-invisible bridge passages (relevant to intermediate entities, not the query); grounded-bridge reranking fixes the demotion"
+ },
+ {
+  "id": "2612.06650v1",
+  "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+  "authors": "Martin Schröder",
+  "url": "https://arxiv.org/abs/2612.06650v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/calibrated-closed-form-direct-knowledge-editing-in-lang",
+  "skill_category": "nlp-llm",
+  "note": "BRaiN: calibrated closed-form knowledge editing - one least-squares solve per layer writes/erases facts and transfers fine-tuned knowledge as compact patches"
+ },
+ {
+  "id": "2612.07026v1",
+  "title": "Learning Token-Population Geometry for Sparse Mixture-of-Experts",
+  "authors": "Yiyang Guo, Rui-Jie Zhu, Jing Qiao, Zhongzhu Zhou...",
+  "url": "https://arxiv.org/abs/2612.07026v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/learning-token-population-geometry-for-sparse-mixture-o",
+  "skill_category": "general-ml",
+  "note": "GGLR: MoE routers guided by EMA population geometry of assigned tokens - load balancing ignores how expert populations organize in hidden space"
+ },
+ {
+  "id": "2612.07603v1",
+  "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+  "authors": "Runguo Li, Dezhen Lu, Lingxiang Gao",
+  "url": "https://arxiv.org/abs/2612.07603v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG",
+   "cs.CL",
+   "cs.DC"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/deployment-optimization/run-exact-rest-compressed-slot-efficient-recurrent-stat",
+  "skill_category": "deployment-optimization",
+  "note": "Hybrid LLM serving: run state exact (per-token rounding compounds), idle states compressed - resolves the concurrency-vs-accuracy dilemma of recurrent state slots"
+ },
+ {
+  "id": "2612.06896v1",
+  "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+  "authors": "Sunkalp Chandra, Gautham Korrapati, Dheeraj Chintapalli, Seungyong Yang...",
+  "url": "https://arxiv.org/abs/2612.06896v1",
+  "utility": 0.87,
+  "categories": [
+   "q-bio.NC",
+   "cs.LG",
+   "cs.NE"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/neuroscience/neuroloom-modeling-cortical-microcircuits-with-spiking",
+  "skill_category": "neuroscience",
+  "note": "NeuroLoom: open-source end-to-end framework to design, validate and analyze SNN models of cortical microcircuits against experimental data"
+ },
+ {
+  "id": "2612.06920v1",
+  "title": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
+  "authors": "Sam Padilla",
+  "url": "https://arxiv.org/abs/2612.06920v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.RO",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/signal-control-systems/thinking-faster-direct-control-vs-code-as",
+  "skill_category": "signal-control-systems",
+  "note": "Bicycle-riding humanoid decouples speed vs grounding: PPO beats code-as-policy and direct LLM control in fast dynamics - grounding, not just latency, limits LLM motor control"
+ },
+ {
+  "id": "2612.07204v1",
+  "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+  "authors": "Jianxun Cui, Ping Wu, Tianhao Yang",
+  "url": "https://arxiv.org/abs/2612.07204v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.RO",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/signal-control-systems/cs-wam-conformal-safety-shielded-latent-world-action-mo",
+  "skill_category": "signal-control-systems",
+  "note": "CS-WAM: conformal safety shields on latent world-action models catch clearance-predictor hallucination under OOD driving where QP filters blow tail latency"
+ },
+ {
+  "id": "2612.06918v1",
+  "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+  "authors": "Duo An, Lei Bai, Mingchen Chen, Yongxing Dai...",
+  "url": "https://arxiv.org/abs/2612.06918v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/healthcare-bio/frontierdrugbench-benchmarking-intrinsic-llm-capabiliti",
+  "skill_category": "healthcare-bio",
+  "note": "FrontierDrugBench: 1,154 expert-designed drug discovery/development tasks show frontier LLM intrinsic capabilities (no tools) vs specialized baselines"
+ },
+ {
+  "id": "2612.07252v1",
+  "title": "Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins",
+  "authors": "Francesco Calvanese, Jorge Fernandez-de-Cossio-Diaz, Lorenzo Rosset, Martin Weigt...",
+  "url": "https://arxiv.org/abs/2612.07252v1",
+  "utility": 0.87,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/likelihood-is-not-sample-quality-correcting-generative",
+  "skill_category": "general-ml",
+  "note": "Likelihood is not sample quality: local entropy correction fixes systematic likelihood bias across text/images/proteins - accessible-volume framing"
+ },
+ {
+  "id": "2612.07980v1",
+  "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+  "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+  "url": "https://arxiv.org/abs/2612.07980v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/aopsi-assisted-on-policy-self-improvement-for-world-act",
+  "skill_category": "multi-agent-rl",
+  "note": "AOPSI: assisted on-policy self-improvement fixes action-exposure bias in world action models via composite-task data and closed-loop state-shift exposure"
+ },
+ {
+  "id": "2612.07874v1",
+  "title": "General-purpose language models predict variant effects across molecular systems",
+  "authors": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu...",
+  "url": "https://arxiv.org/abs/2612.07874v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "q-bio.QM"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/healthcare-bio/general-purpose-language-models-predict-variant-effects",
+  "skill_category": "healthcare-bio",
+  "note": "General-purpose LMs match or beat specialized models at predicting variant effects across molecular systems; biological knowledge + reasoning underpins zero-shot performance"
+ },
+ {
+  "id": "2612.07865v1",
+  "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+  "authors": "Albert Dorador, Christophe Pérignon, Flore Sentenac",
+  "url": "https://arxiv.org/abs/2612.07865v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "cs.CY"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/transparent-where-it-matters-most-combining-interpretab",
+  "skill_category": "ai-safety-eval",
+  "note": "Transparent where it matters most: hybrid interpretable+black-box routing beats pure-interpretable mandates for high-stakes decisions as frontier gains grow"
+ },
+ {
+  "id": "2612.07456v1",
+  "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+  "authors": "Yunpeng Wang, Yichao Cao, Zhongze Wu, Yi Chen...",
+  "url": "https://arxiv.org/abs/2612.07456v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/robot-morphology-bridges-task-intent-and-robot-native",
+  "skill_category": "multi-agent-rl",
+  "note": "EmbodiX: morphology-representation pretraining enables zero-shot control of unseen robot embodiments; EmbodiVerse-110K first large-scale morphology dataset"
+ },
+ {
+  "id": "2612.07423v1",
+  "title": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
+  "authors": "Jigyansha Jeevan Rout, Amlan Anurag",
+  "url": "https://arxiv.org/abs/2612.07423v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.DB",
+   "cs.AI",
+   "cs.IR"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/deployment-optimization/edgevdb-a-324-kb-vector-database-for",
+  "skill_category": "deployment-optimization",
+  "note": "EdgeVDB: 324 KB embedded vector DB with HNSW + BM25 + entity graph + device-to-device replication for sub-millisecond on-device RAG"
+ },
+ {
+  "id": "2612.07005v1",
+  "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+  "authors": "Xinyu Nan, Zinan Wang, He Huang, Zhiyuan Lin...",
+  "url": "https://arxiv.org/abs/2612.07005v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/deployment-optimization/ced-loop-depth-looping-for-memory-bound-decoder-inferen",
+  "skill_category": "deployment-optimization",
+  "note": "CED-Loop: looped-transformer weight reuse kills the bandwidth-bound prefill tail of causal encoder-decoder PD disaggregation for long-context agentic inference"
+ },
+ {
+  "id": "2612.07748v1",
+  "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+  "authors": "Yuyang Zhang, Yuxin Li",
+  "url": "https://arxiv.org/abs/2612.07748v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/distillation-without-completion-decoupling-on-policy-di",
+  "skill_category": "general-ml",
+  "note": "DWC: on-policy distillation decoupled from full vocabularies (sampled candidates suffice) and full rollouts (causal teacher feedback updates before completion)"
+ },
+ {
+  "id": "2612.07712v1",
+  "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+  "authors": "Lei Ye, Hao Chen, Yichen Zhang, Yonggang Qi",
+  "url": "https://arxiv.org/abs/2612.07712v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/when-teachers-follow-student-errors-restoring-action-le",
+  "skill_category": "multi-agent-rl",
+  "note": "Reasoning-induced action lock-in: student errors bias the teacher's judgment at action positions, shrinking the corrective gap - action-level self-distillation restored"
+ },
+ {
+  "id": "2612.07094v1",
+  "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+  "authors": "Hongyi Yang, Ke Ma, Yanshan Li, Linhui Dai...",
+  "url": "https://arxiv.org/abs/2612.07094v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/accept-repair-or-restart-step-level-risk-aware-slm-llm",
+  "skill_category": "multi-agent-rl",
+  "note": "RADA: step-level risk-aware SLM-LLM collaboration with accept/repair/restart actions, replacing response-level confidence escalation rules"
+ },
+ {
+  "id": "2612.06988v1",
+  "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
+  "authors": "Yanlong Song, Xiaofei Zhou, Jizheng Ma, Yu Wang...",
+  "url": "https://arxiv.org/abs/2612.06988v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/action-contrast-dpo-agent-calibration-with-competing-ac",
+  "skill_category": "multi-agent-rl",
+  "note": "Action-Contrast DPO calibrates tool-calling agents against competing plausible actions instead of scalar-confidence routing"
+ },
+ {
+  "id": "2612.07273v1",
+  "title": "Cooperative agents specialize more but explore less",
+  "authors": "Bufan Gao, James Evans, Xuechunzi Bai",
+  "url": "https://arxiv.org/abs/2612.07273v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.MA",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/cooperative-agents-specialize-more-but-explore-less",
+  "skill_category": "multi-agent-rl",
+  "note": "Cooperative agents specialize more but explore less in sequential social dilemmas, eventually undermining group performance - cooperation reshapes exploration"
+ },
+ {
+  "id": "2612.07358v1",
+  "title": "ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models",
+  "authors": "Junhao Chen, Zhen Tian, Ling Chen, Liangjian Wen...",
+  "url": "https://arxiv.org/abs/2612.07358v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/exabs-jepa-learning-execution-aware-abstractions-for-hi",
+  "skill_category": "general-ml",
+  "note": "ExAbs-JEPA: execution-aware temporal abstractions - the controller shapes what hierarchical world models learn to request, fixing infeasible waypoints"
+ },
+ {
+  "id": "2612.07060v1",
+  "title": "Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving",
+  "authors": "Yifeng Xiong, Chenxi Lin, Feng Qiao, Wei Liu...",
+  "url": "https://arxiv.org/abs/2612.07060v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.AI",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/signal-control-systems/reason-slowly-drive-fast-distilling-explicit-reasoning",
+  "skill_category": "signal-control-systems",
+  "note": "RIDE internalizes explicit driving reasoning into latent decision tokens - slow-path reasoning distillation without inference-time trace generation"
+ },
+ {
+  "id": "2612.07000v1",
+  "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+  "authors": "Linghan Chen, Yudong Gao, SiYuan Ma, Wenhan Wu...",
+  "url": "https://arxiv.org/abs/2612.07000v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.RO",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/from-expert-paths-to-task-failure-visual",
+  "skill_category": "security-privacy",
+  "note": "RouteTrap: routing-aware visual backdoors in MoE VLA robot policies induce closed-loop task failure while preserving clean-task competence"
+ },
+ {
+  "id": "2612.06768v1",
+  "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+  "authors": "Junde Wu, Jiayuan Zhu, Minhao Hu, Weixiang Shen...",
+  "url": "https://arxiv.org/abs/2612.06768v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/relpo-resolution-lifted-policy-optimization-for-rl-post",
+  "skill_category": "nlp-llm",
+  "note": "ReLPO: resolution-lifted credit assignment for AR-diffusion hybrid LMs - outcome credit split across latent refinement and committed tokens"
+ },
+ {
+  "id": "2612.06666v1",
+  "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+  "authors": "Isabella Shapland, Hardy Chen, Cihang Xie, Yuyin Zhou",
+  "url": "https://arxiv.org/abs/2612.06666v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.CL",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/break-the-loop-with-good-attention-visual-attention-bas",
+  "skill_category": "nlp-llm",
+  "note": "FT-GRPO: frozen visual-attention probes break GRPO repetition collapse - image-to-text attention drift predicts correctness, used only in task-reward ties"
+ },
+ {
+  "id": "2612.06757v1",
+  "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+  "authors": "Yilei Zhao, Wentao Zhang, Xuan Wang, Lei Xiao...",
+  "url": "https://arxiv.org/abs/2612.06757v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/learning-at-and-beyond-the-competence-boundary",
+  "skill_category": "nlp-llm",
+  "note": "CASE: competence-aware selection with error-targeted task generation creates new practice beyond the competence boundary, not just reweighting existing tasks"
+ },
+ {
+  "id": "2612.06732v1",
+  "title": "Unified Continuous Diffusion for Multimodal Modeling",
+  "authors": "Jiho Park, Sanghyun Lee, Junwan Kim, Seonghu Jeon...",
+  "url": "https://arxiv.org/abs/2612.06732v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/unified-continuous-diffusion-for-multimodal-modeling",
+  "skill_category": "nlp-llm",
+  "note": "Unified Continuous Diffusion: generating text and images with one continuous diffusion objective eases modality-objective competition in unified multimodal models"
+ },
+ {
+  "id": "2612.06739v1",
+  "title": "Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning",
+  "authors": "Vikrant Jaltare, Johannes Leugering, Gert Cauwenberghs",
+  "url": "https://arxiv.org/abs/2612.06739v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.NE",
+   "cs.AR",
+   "cs.ET",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/spiking-neuromorphic/stochastic-threshold-sampling-of-exponential-family-act",
+  "skill_category": "spiking-neuromorphic",
+  "note": "Stochastic threshold sampling realizes exponential-family activations and exact gradients via XOR of bipolar samples - mixed-signal in-memory computing"
+ },
+ {
+  "id": "2612.06754v1",
+  "title": "Learning PDE evolution laws from few trajectories with a decoupled neural operator",
+  "authors": "Huiyu Yang, Zhongxin Yang, Yuntian Chen, Jianchun Wang",
+  "url": "https://arxiv.org/abs/2612.06754v1",
+  "utility": 0.86,
+  "categories": [
+   "physics.flu-dyn",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/physics-math/learning-pde-evolution-laws-from-few-trajectories",
+  "skill_category": "physics-math",
+  "note": "DNO: decoupled neural operator separates linear spatial operators from pointwise nonlinearity, learning PDE evolution laws from few off-distribution trajectories"
+ },
+ {
+  "id": "2612.07308v1",
+  "title": "Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia",
+  "authors": "Ranan Venancio, Luís Conde Bento, Lio Gonçalves, Teresa Mendonça",
+  "url": "https://arxiv.org/abs/2612.07308v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "eess.SY"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/signal-control-systems/lethe-a-physics-initialized-state-space-policy-for-clos",
+  "skill_category": "signal-control-systems",
+  "note": "Lethe: physics-initialized state-space policy for closed-loop propofol anesthesia isolates where learning adds value over model-based MPC ladders"
+ },
+ {
+  "id": "2612.06763v1",
+  "title": "ArcPsi: A Parameter-Efficient Pfaffian Neural Wavefunction with Many-Body Backflow",
+  "authors": "Yujie Xue, Dong H. Zhang",
+  "url": "https://arxiv.org/abs/2612.06763v1",
+  "utility": 0.86,
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/quantum/arcpsi-a-parameter-efficient-pfaffian-neural-wavefuncti",
+  "skill_category": "quantum",
+  "note": "ArcPsi: Pfaffian neural wavefunction with many-body backflow and blockwise dual-space stochastic reconfiguration for electronic structure"
+ },
+ {
+  "id": "2612.06859v1",
+  "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+  "authors": "Wannita Takerngsaksiri, Manya Mahajan, Scott Barnett",
+  "url": "https://arxiv.org/abs/2612.06859v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.SE",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/how-far-is-a-local-self-adaptive-agent",
+  "skill_category": "ai-safety-eval",
+  "note": "Local self-adaptive agents narrow but do not close the gap to frontier models on scientifically-wrong-but-running code; refinement helps where unit tests exist"
+ },
+ {
+  "id": "2612.07385v1",
+  "title": "Scaling Enables Generalist Brain MRI Foundation Models",
+  "authors": "Asbjørn Munk, Stefano Cerri, Jakob Ambsdorf, Daniel Penchev...",
+  "url": "https://arxiv.org/abs/2612.07385v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/healthcare-bio/scaling-enables-generalist-brain-mri-foundation-models",
+  "skill_category": "healthcare-bio",
+  "note": "BIG-FOMO: scaling 3D vision transformers to 1B params on 2.8M brain MRI scans overcomes the classification-vs-segmentation trade-off at native resolution"
+ },
+ {
+  "id": "2612.07587v1",
+  "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+  "authors": "Yiting Liu, Zhi-Hong Deng",
+  "url": "https://arxiv.org/abs/2612.07587v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.CV",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/vision-generative/say-what-you-see-interpretable-sparse-autoencoder",
+  "skill_category": "vision-generative",
+  "note": "SaySee: label-free SAE gating on frozen VLM visual activations gives interpretable image-content coherence scores that reduce hallucination in one pass"
+ },
+ {
+  "id": "2612.07766v1",
+  "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+  "authors": "Nghia Quang Nguyen, Hoang-Loc Cao, Truong Thanh Hung Nguyen, Tai Le Quy...",
+  "url": "https://arxiv.org/abs/2612.07766v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-reasoning/which-facts-deserve-a-second-look-certificate-guided",
+  "skill_category": "ai-reasoning",
+  "note": "AGER: certificate-guided evidence reinspection - subset-minimal Boolean certificates tell neuro-symbolic reasoners exactly which facts to recheck against the source"
+ },
+ {
+  "id": "2612.07926v1",
+  "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+  "authors": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+  "url": "https://arxiv.org/abs/2612.07926v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/tools-frameworks/underpar-a-budget-capped-llm-agent-harness-for",
+  "skill_category": "tools-frameworks",
+  "note": "UnderPar: USD 3/problem Lean proof optimization harness - delta conversations (append-only new info in cached conversations) beat full-history contexts"
+ },
+ {
+  "id": "2612.06719v1",
+  "title": "KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models",
+  "authors": "Walaa Amer, Fadi Kurdahi",
+  "url": "https://arxiv.org/abs/2612.06719v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.LG",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/kanroute-learned-adaptive-expert-routing-for-energy-eff",
+  "skill_category": "general-ml",
+  "note": "KANRoute: frozen-router KAN correction stops top-p expert routing earlier on easy tokens - 6.15/8 experts per token at matched perplexity"
+ },
+ {
+  "id": "2612.06712v1",
+  "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+  "authors": "Jiawei Ren, Zefan Cai, Junjie Hu",
+  "url": "https://arxiv.org/abs/2612.06712v1",
+  "utility": 0.86,
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/memory/ebm-evolving-belief-memory-for-continual-learning",
+  "skill_category": "memory",
+  "note": "EBM: evolving belief memory tracks evidence-based belief status of environment propositions across continual-learning tasks instead of raw histories"
+ },
+ {
+  "id": "2612.07855v1",
+  "title": "Lattice $φ^4$ theory from neural networks",
+  "authors": "Vishnu Jejjala, Brandon Robinson",
+  "url": "https://arxiv.org/abs/2612.07855v1",
+  "utility": 0.85,
+  "categories": [
+   "hep-th",
+   "cs.LG",
+   "hep-lat"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/physics-math/lattice-φ4-theory-from-neural-networks",
+  "skill_category": "physics-math",
+  "note": "First numerical realization of periodic lattice phi-4 theory in neural network field theory; dependent-weights theorem for interacting representations"
+ },
+ {
+  "id": "2612.07950v1",
+  "title": "Manifold-Weighted Neural Networks",
+  "authors": "Junyu Ren, Lek-Heng Lim",
+  "url": "https://arxiv.org/abs/2612.07950v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.NE"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/physics-math/manifold-weighted-neural-networks",
+  "skill_category": "physics-math",
+  "note": "Manifold-weighted neural networks: universal approximation with weight matrices constrained to Lie-group orbit manifolds, closed-form Riemannian optimization catalog"
+ },
+ {
+  "id": "2612.06810v1",
+  "title": "The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads",
+  "authors": "Kangqiao Liu",
+  "url": "https://arxiv.org/abs/2612.06810v1",
+  "utility": 0.85,
+  "categories": [
+   "stat.ML",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "cs.LG",
+   "math.OC"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/physics-math/the-one-step-symmetry-defect-of-stochastic-gradient",
+  "skill_category": "physics-math",
+  "note": "One-step symmetry defect gives exact per-mini-batch SGD description; noise-only diffusion approximations mislead on rescaling channels"
+ },
+ {
+  "id": "2612.07486v1",
+  "title": "Rate, class, and the missing conserved quantity in language models",
+  "authors": "Ron Yellin Bergovoy, Yaniv David, Doron Gower",
+  "url": "https://arxiv.org/abs/2612.07486v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cond-mat.stat-mech"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/rate-class-and-the-missing-conserved-quantity",
+  "skill_category": "nlp-llm",
+  "note": "Rate vs class in scaled LMs: local rules set rates, structural properties set growth classes, and rate improvements never change the class - the wall facing scaled models"
+ },
+ {
+  "id": "2612.07822v1",
+  "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+  "authors": "Siddhant Agarwal, Caleb Chuck, Harshit Sikchi, Jiaheng Hu...",
+  "url": "https://arxiv.org/abs/2612.07822v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/a-successor-measure-based-framework-for-unsupervised-rl",
+  "skill_category": "multi-agent-rl",
+  "note": "Successor-measure framework unifies goal-conditioned RL, flow-based and momentum-based unsupervised RL under one pretraining abstraction"
+ },
+ {
+  "id": "2612.06748v1",
+  "title": "HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem",
+  "authors": "Vivek Anand Rajopanth, Rakesh Nagi, Asser Tantawi",
+  "url": "https://arxiv.org/abs/2612.06748v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.DC",
+   "cs.LG",
+   "math.OC"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/systems-engineering/heatflow-a-non-autoregressive-solution-to-the-cloud",
+  "skill_category": "systems-engineering",
+  "note": "HeatFlow: MILP-aided non-autoregressive GNN scheduling for cloud workflows - low latency without hand-crafted heuristics"
+ },
+ {
+  "id": "2612.07253v1",
+  "title": "Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences",
+  "authors": "Akshit Jindal, Saket Anand, Chetan Arora, Vikram Goyal",
+  "url": "https://arxiv.org/abs/2612.07253v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.CV",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/security-privacy/whose-clip-is-it-anyway-watermarking-contrastive",
+  "skill_category": "security-privacy",
+  "note": "Behavioral CLIP watermarking encodes a 64-bit signature as prompt preferences, matching the prompt-conditioned similarity interface without closed-set assumptions"
+ },
+ {
+  "id": "2612.06691v1",
+  "title": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
+  "authors": "Richard J. Young",
+  "url": "https://arxiv.org/abs/2612.06691v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/the-selection-rule-can-reverse-llm-abliteration",
+  "skill_category": "ai-safety-eval",
+  "note": "Selection-rule choice reverses LLM abliteration tool comparisons (Heretic 1.x vs 2.0 on Qwen2.5) - evaluation rules dominate tool rankings"
+ },
+ {
+  "id": "2612.06689v1",
+  "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
+  "authors": "Bikram Khanal, Pablo Rivas",
+  "url": "https://arxiv.org/abs/2612.06689v1",
+  "utility": 0.85,
+  "categories": [
+   "quant-ph",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/quantum/the-information-cost-of-generalization-in-quantum",
+  "skill_category": "quantum",
+  "note": "Exact finite-sample information optimum for quantum learning of cyclic thresholds: m^-2 generalization with explicit leading coefficients"
+ },
+ {
+  "id": "2612.07215v1",
+  "title": "Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model",
+  "authors": "Janik Kreit, Dominic Schuh, Lena Funcke",
+  "url": "https://arxiv.org/abs/2612.07215v1",
+  "utility": 0.85,
+  "categories": [
+   "cond-mat.str-el",
+   "cs.LG",
+   "hep-lat"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/quantum/scaling-of-symmetry-informed-autoregressive-neural-netw",
+  "skill_category": "quantum",
+  "note": "Symmetry-informed autoregressive NNs cut Hubbard-model training cost to O(N^1.73); effective sample size saturation at low temperature is the scaling obstacle"
+ },
+ {
+  "id": "2612.07472v1",
+  "title": "CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives",
+  "authors": "Bowen Deng, Jingyu Yang, Daifeng Li",
+  "url": "https://arxiv.org/abs/2612.07472v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-reasoning/causalnarrative-benchmarking-counterfactual-reasoning-i",
+  "skill_category": "ai-reasoning",
+  "note": "CausalNarrative: 1,000 SCM-derived problems isolate how rules-vs-narrative framing flips LLM counterfactual judgments, solved by exact enumeration"
+ },
+ {
+  "id": "2612.07802v1",
+  "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+  "authors": "Tengfei Shao",
+  "url": "https://arxiv.org/abs/2612.07802v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.IR"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/beyond-query-resampling-reference-pool-intervals-for-sy",
+  "skill_category": "ai-safety-eval",
+  "note": "Reference-pool intervals resample judge layers for LLM relevance judgments - within-panel precision overstates certainty about system differences"
+ },
+ {
+  "id": "2612.07780v1",
+  "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+  "authors": "Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou...",
+  "url": "https://arxiv.org/abs/2612.07780v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL",
+   "cs.HC"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/when-ai-agents-fall-short-evaluating-computer-use",
+  "skill_category": "ai-safety-eval",
+  "note": "First human-centered evaluation of computer-use agents with blind screen-reader users: 1,258 real commands across 12 desktop apps via OLLA prototype"
+ },
+ {
+  "id": "2612.06954v1",
+  "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+  "authors": "Herman Wandabwa, Arun K Lenin, Julian Garratt, Shaila Pervin...",
+  "url": "https://arxiv.org/abs/2612.06954v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/ai-safety-eval/signals-of-need-evaluating-llm-agent-recognition",
+  "skill_category": "ai-safety-eval",
+  "note": "Signals of Need: controlled multi-turn framework tests whether LLM agents recognize and adapt to vulnerability-related circumstances across 10 categories"
+ },
+ {
+  "id": "2612.06880v1",
+  "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+  "authors": "Mingyuan Hou, Qiaozhu Zhai, Wenkai Zhang, Yuhang Zhu...",
+  "url": "https://arxiv.org/abs/2612.06880v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/limbo-llm-guided-interpretable-mechanism-calibrated-bay",
+  "skill_category": "general-ml",
+  "note": "LIMBO: mechanism-calibrated LLM-guided Bayesian optimization validates and calibrates LLM hypotheses against observations before use"
+ },
+ {
+  "id": "2612.06889v1",
+  "title": "Correcting Split-Sample Skill Scores for a Noisy Baseline",
+  "authors": "Jinsong Tan",
+  "url": "https://arxiv.org/abs/2612.06889v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "q-bio.QM",
+   "stat.ME"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/correcting-split-sample-skill-scores-for-a-noisy",
+  "skill_category": "general-ml",
+  "note": "Split-sample skill scores keep noisy-baseline noise: R* = 1-(1-R)/(1-q) disattenuation corrects inflated forecast skill from shared baseline noise"
+ },
+ {
+  "id": "2612.06903v1",
+  "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+  "authors": "Hanrui Xu, Zongji Yu, Bo Peng, Yingjun Shang...",
+  "url": "https://arxiv.org/abs/2612.06903v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/pairs-causal-adaptation-of-world-model-agents",
+  "skill_category": "general-ml",
+  "note": "PAIRS: test-time paired action attribution adapts action-conditioned world models to changed dynamics without indiscriminate recalibration"
+ },
+ {
+  "id": "2612.07723v1",
+  "title": "Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models",
+  "authors": "Övgü Özdemir, Erdem Akagündüz",
+  "url": "https://arxiv.org/abs/2612.07723v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/separating-rate-from-signal-in-per-token-masking",
+  "skill_category": "nlp-llm",
+  "note": "Matched controls separate masking rate, weight spread and token-signal effects in diffusion LM masking schedules - only the last carries token-level information"
+ },
+ {
+  "id": "2612.07023v1",
+  "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+  "authors": "Maxim Iziumov, Rinat Mullakhmetov, Valentin Malykh, Ivan Titov",
+  "url": "https://arxiv.org/abs/2612.07023v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/nlp-llm/assess-then-answer-limiting-over-refusal-in-multilingua",
+  "skill_category": "nlp-llm",
+  "note": "Assess-Then-Answer separates safety assessment from generation in multilingual self-distillation, cutting over-refusal while keeping harmful-compliance gains"
+ },
+ {
+  "id": "2612.07153v1",
+  "title": "Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training",
+  "authors": "Yuze Zhao, Peixiang Tan, Yunlin Mao, Kaiwen Wei...",
+  "url": "https://arxiv.org/abs/2612.07153v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/deployment-optimization/twinkle-a-composable-training-as-a-service-infrastructu",
+  "skill_category": "deployment-optimization",
+  "note": "Twinkle: operations-as-unit Training-as-a-Service for multi-tenant SFT/DPO/GRPO across NVIDIA and Ascend with logical resource adapters"
+ },
+ {
+  "id": "2612.07445v1",
+  "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+  "authors": "Chaitanya Manem, Pretam Ray, Gaurav Sarkar, Umang Pandey...",
+  "url": "https://arxiv.org/abs/2612.07445v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.CL",
+   "cs.AI",
+   "cs.SE"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/multi-agent-rl/repo2reproduce-an-agentic-system-guided-by-skills",
+  "skill_category": "multi-agent-rl",
+  "note": "Repo2Reproduce: skills-and-tools-guided agents fix the three recurring ML-reproduction failures (stage skipping, default drift, porting rewrites) on AMD ROCm"
+ },
+ {
+  "id": "2612.07139v1",
+  "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+  "authors": "Xihao Piao, Zheng Chen, Yasuko Matsubara, Yasushi Sakurai",
+  "url": "https://arxiv.org/abs/2612.07139v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/general-ml/are-time-series-foundation-models-ready-for",
+  "skill_category": "general-ml",
+  "note": "UseCast: zero-shot TSFM benchmark asking laws/paths/events questions - leaderboard WQL gains do not mean usable forecasts"
+ },
+ {
+  "id": "2612.07083v1",
+  "title": "MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding",
+  "authors": "Xiran Xu, Yujie Yan, Songyi Li, Linze Zheng...",
+  "url": "https://arxiv.org/abs/2612.07083v1",
+  "utility": 0.85,
+  "categories": [
+   "cs.LG",
+   "cs.HC",
+   "eess.SP"
+  ],
+  "published": "2026-12-04",
+  "skill_dir": "/Users/hiyenwong/projects/ai_collection/collection/skills/neuroscience/mdfnet-multi-dimension-fusion-of-eeg-features-for",
+  "skill_category": "neuroscience",
+  "note": "MDFNet: multi-dimension EEG fusion (spatial/band/temporal) for auditory spatial attention decoding robust to evaluation-strategy shifts"
  }
 ]
